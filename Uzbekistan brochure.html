@@ -1,0 +1,2387 @@
+
+     <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Study in Uzbekistan – MBBS Brochure · 4inDegree</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Jost:wght@200;300;400;500;600;700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box; margin: 0; padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+      color-adjust: exact !important;
+    }
+    :root {
+      /* Uzbekistan flag–inspired palette
+         Blue (sky) · White · Green · Red accents (flag bands) */
+      --forest: #0A6B8C;          /* deep azure — primary brand */
+      --forest-2: #1287AD;        /* mid azure */
+      --forest-3: #1FA3C7;        /* bright azure */
+      --forest-light: #5EC8E0;    /* light sky */
+      --forest-pale: #D6F1F8;     /* pale sky */
+      --forest-mist: #EAF7FB;     /* mist surfaces */
+
+      /* Flag red — thin accent only */
+       --crimson: #CE1126;
+      --crimson-soft: #E04A5A;
+      --crimson-pale: #FDECEE;
+
+      /* Flag green — secondary accent (replaces champagne gold) */
+      --gold: #1EB53A;
+      --gold-light: #4DC96A;
+      --gold-pale: #E8F8EC;
+
+      /* Cool ivory / white field */
+      --ivory: #F7FBFC;
+      --ivory-2: #F0F6F8;
+      --ivory-3: #E4EEF2;
+      --ivory-4: #D5E4EA;
+
+      /* Text — deep navy charcoal */
+      --ink: #0C2438;
+      --ink-soft: #1A3A52;
+      --ink-muted: #4A6A7E;
+      --muted: #7A96A6;
+      --rule: #C5D8E2;
+      --rule-light: #E0ECF1;
+
+      /* Dark surfaces */
+      --obsidian: #0A2A3A;
+      --obsidian-2: #0E3448;
+      --obsidian-3: #15445C;
+      --obsidian-4: #1C5670;
+      --accent: #0A6B8C;
+      --gold-2: #1EB53A;
+      --gold-3: #4DC96A;
+    }
+
+    /* Uzbekistan flag stripe accent utility */
+    .uz-flag-stripe {
+      height: 4px;
+      width: 100%;
+      background: linear-gradient(90deg,
+        #1EB53A 0%, #1EB53A 32%,
+        #CE1126 32%, #CE1126 34%,
+        #FFFFFF 34%, #FFFFFF 66%,
+        #CE1126 66%, #CE1126 68%,
+        #0A6B8C 68%, #0A6B8C 100%);
+    }
+
+    html, body { margin: 0; padding: 0; width: 100%; }
+    body { font-family: 'Jost', sans-serif; background: #5A7F92; padding: 20px 0; }
+    img { image-rendering: -webkit-optimize-contrast; display: block; max-width: 100%; }
+    svg { overflow: visible !important; }
+    .page, .page-fixed, .uni-detail-page {
+      width: 794px; height: 1123px; overflow: hidden;
+      page-break-after: always; break-after: page;
+      position: relative; margin: 0 auto 20px;
+      box-shadow: 0 32px 80px rgba(0,0,0,.28), 0 8px 24px rgba(0,0,0,.12);
+      isolation: isolate; background: var(--ivory) !important;
+    }
+    .uni-detail-page { display: flex; flex-direction: column; justify-content: flex-start; }
+    .uni-hero { height: 318px; position: relative; width: 100%; display: flex; align-items: center; flex-shrink: 0; background: var(--ivory) !important; overflow: hidden; }
+    .hero-img-container { position: absolute; right: 0; top: 0; width: 75%; height: 100%; overflow: hidden; z-index: 1; }
+    .hero-img-container img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-img-container::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, var(--ivory) 0%, rgba(250,248,244,0.95) 15%, rgba(250,248,244,0) 45%) !important; z-index: 2; }
+    .uni-hero::before { content: ''; position: absolute; left: 0; top: 0; width: 26%; height: 100%; background: var(--ivory) !important; z-index: 2; display: block; }
+    .hero-text-overlay { position: relative; z-index: 5; padding-left: 40px; width: 58%; }
+    .uni-pre-lbl { font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--forest-2); font-weight: 700; margin-bottom: 7px; display: block; }
+    .uni-main-h { font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 700; line-height: 0.95; color: var(--ink); margin-bottom: 12px; }
+    .uni-loc { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--forest-2); font-weight: 600; }
+    .uni-loc svg { width: 15px !important; height: 15px !important; fill: currentColor; flex-shrink: 0; }
+    .estd-label-box { position: absolute; top: 24px; right: 40px; background: var(--forest) !important; color: #fff !important; padding: 10px 16px; border-radius: 10px; text-align: center; z-index: 100; }
+    .estd-txt { font-size: 7px; text-transform: uppercase; letter-spacing: 0.2em; display: block; opacity: 0.6; }
+    .estd-yr { font-family: 'Cormorant Garamond', serif; font-size: 19px; font-weight: 700; }
+    .uni-info-container { margin: -36px 40px 0; background: #fff !important; border-radius: 18px; box-shadow: 0 1px 0 rgba(10,107,140,0.25); display: flex; z-index: 10; overflow: hidden; border: 1.5px solid rgba(10,107,140,0.18); flex-shrink: 0; }
+    .about-col { flex: 1.3; padding: 22px 28px; }
+    .about-col h4 { font-family: 'Cormorant Garamond', serif; font-size: 16px; color: var(--forest); text-transform: uppercase; margin-bottom: 8px; font-weight: 700; }
+    .about-col p { font-size: 11px; line-height: 1.55; color: #444; text-align: justify; }
+    .stats-col { flex: 1; padding: 10px; display: flex; background: transparent !important; }
+    .stats-inner-box { background: #FFFFFF !important; width: 100%; border-radius: 13px; display: grid; grid-template-columns: 1fr 1fr; border: 1px solid #E0ECF1; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.04), 0 1px 0 rgba(10,107,140,0.12); overflow: hidden; }
+    .stat-tile { padding: 16px 12px; border-right: 1px solid #E8F0F4; border-bottom: 1px solid #E8F0F4; display: flex; flex-direction: row; align-items: center; gap: 10px; background: #FFFFFF !important; }
+    .stat-tile:nth-child(even) { border-right: none; }
+    .stat-tile:nth-last-child(-n+2) { border-bottom: none; }
+    .s-icon-shell { width: 28px; height: 28px; border-radius: 50%; background: var(--forest-mist) !important; color: var(--forest); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .s-text-wrap { display: flex; flex-direction: column; }
+    .s-label { font-size: 7px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.05em; font-weight: 600; }
+    .s-val { font-size: 11px; font-weight: 700; color: var(--ink); }
+    .feature-grid { padding: 12px 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; flex-shrink: 0; }
+    .feat-card { background: #fff !important; padding: 10px 8px; border-radius: 10px; text-align: center; border: 1px solid rgba(10,107,140,0.16); box-shadow: 0 1px 0 rgba(10,107,140,0.18); display: flex; align-items: center; justify-content: center; min-height: 36px; }
+    .feat-card b { font-size: 8px; text-transform: uppercase; display: block; color: var(--ink); line-height: 1.2; font-weight: 700; letter-spacing: 0.02em; }
+    .fee-block { padding: 8px 40px; flex-grow: 1; flex-shrink: 1; display: flex; flex-direction: column; justify-content: center; gap: 8px; min-height: 0; }
+    .fee-header-text h4 { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 700; text-transform: uppercase; margin-bottom: 8px; color: var(--forest); }
+    .fee-table-main { width: 100%; border-collapse: collapse; border-radius: 10px; overflow: hidden; table-layout: fixed; border: 1px solid #B8D4E0; }
+    .fee-table-main th { background: var(--forest) !important; color: #fff !important; padding: 10px 12px; text-align: left; text-transform: uppercase; font-size: 8px; border-bottom: 1px solid rgba(255,255,255,0.1); letter-spacing: 0.05em; }
+    .fee-table-main td { padding: 8px 12px; border: 1px solid #C5DCE8; color: var(--ink-soft); font-size: 11px; background: #fff !important; }
+    .fee-table-main .total-hl { font-weight: 700; color: var(--forest); background: var(--forest-mist) !important; }
+    .accred-strip { background: var(--forest) !important; margin: 0 40px 16px; border-radius: 13px; padding: 16px 20px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; flex-shrink: 0; }
+    .accred-item { display: flex; align-items: center; gap: 8px; color: #FFF; }
+    .accred-icon { width: 28px; height: 28px; border-radius: 8px; background: rgba(255,255,255,0.12) !important; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .accred-icon svg { width: 16px; height: 16px; color: var(--forest-light); overflow: visible; }
+    .accred-txt b { font-size: 8px; color: var(--forest-light); display: block; text-transform: uppercase; letter-spacing: 0.05em; }
+    .accred-txt span { font-size: 7px; color: #fff; opacity: 0.55; display: block; }
+    @media print {
+      @page { size: A4; margin: 0 !important; }
+      html, body { background: transparent !important; width: 794px !important; margin: 0 !important; padding: 0 !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      .page, .page-fixed, .uni-detail-page { margin: 0 !important; box-shadow: none !important; page-break-after: always !important; break-after: page !important; width: 794px !important; height: 1123px !important; overflow: hidden !important; background: var(--ivory) !important; }
+      section { page-break-after: always !important; break-after: page !important; }
+      section:last-of-type, body > section:last-of-type .page-fixed { page-break-after: auto !important; break-after: auto !important; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== PAGE 1 — COVER ===================== -->
+<section id="page-1-cover">
+<style>
+.pg1 { background: var(--forest) !important; position: relative; overflow: hidden; }
+.pg1-dark-wash { position: absolute; inset: 0; background: linear-gradient(105deg, rgba(13,21,28,.92) 0%, rgba(13,21,28,.82) 38%, rgba(13,21,28,.35) 58%, rgba(13,21,28,.12) 100%) !important; z-index: 1; }
+.pg1-warmth { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 80% at 75% 50%, rgba(30,181,58,.12) 0%, rgba(30,181,58,0) 65%) !important; z-index: 2; pointer-events: none; }
+.pg1-nav { position: absolute; top: 0; left: 0; right: 0; z-index: 10; padding: 26px 44px; display: flex; align-items: center; justify-content: space-between; }
+.pg1-nav-right { display: flex; align-items: center; gap: 8px; position: relative; z-index: 12; }
+.pg1-nav-tag { font-size: 9.5px; letter-spacing: .28em; text-transform: uppercase; color: #FFFFFF; font-weight: 600; }
+.pg1-nav-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--crimson) !important; }
+.pg1-nav-dest { font-size: 9.5px; letter-spacing: .28em; text-transform: uppercase; color: var(--forest-pale); font-weight: 600; }
+.pg1-body { position: absolute; top: 0; left: 0; bottom: 120px; width: 58%; z-index: 8; padding: 108px 44px 0 44px; display: flex; flex-direction: column; justify-content: center; }
+.pg1-pretag { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 24px; }
+.pg1-pretag-line { width: 20px; height: 1.5px; background: var(--crimson); opacity: .95; }
+.pg1-pretag-txt { font-size: 8px; letter-spacing: .5em; text-transform: uppercase; color: var(--gold-light); font-weight: 500; }
+.pg1-h1-line1 { font-family: 'Cormorant Garamond', serif; font-size: 48px; line-height: 1.0; font-weight: 400; color: rgba(250,248,244,.9); letter-spacing: -.01em; display: block; }
+.pg1-h1-line2 { font-family: 'Cormorant Garamond', serif; font-size: 48px; line-height: 1.0; font-weight: 600; color: #F7FBFC; letter-spacing: -.01em; display: block; }
+.pg1-h1-europe { font-family: 'Cormorant Garamond', serif; font-size: 78px; line-height: .88; font-weight: 700; font-style: italic; display: inline-block; letter-spacing: -.03em; color: var(--gold-light) !important; padding: 0 .15em .15em 0; margin: 0 -.15em -.15em 0; }
+.pg1-sub { font-size: 12px; line-height: 1.7; color: rgba(250,248,244,.8); font-weight: 300; margin-top: 22px; max-width: 320px; letter-spacing: .02em; }
+.pg1-sub strong { color: #F7FBFC; font-weight: 500; }
+.pg1-stats-bar { position: absolute; bottom: 150px; left: 44px; right: 44px; z-index: 10; background: rgba(13,21,28,0.75) !important; border: 1px solid rgba(206,17,38,0.25); border-radius: 20px; display: grid; grid-template-columns: repeat(5, 1fr); height: 160px; }
+.pg1-stat { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; padding: 0 10px; }
+.pg1-stat + .pg1-stat { border-left: 1px solid rgba(250,248,244,.1); }
+.pg1-stat-v { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 700; color: var(--gold-light); line-height: 1; letter-spacing: -.02em; text-align: center; }
+.pg1-stat-l { font-size: 7px; text-transform: uppercase; letter-spacing: .22em; color: rgba(125,220,240,.75); font-weight: 500; text-align: center; }
+.pg1-nav-bottom-left { position: absolute; bottom: 46px; left: 44px; z-index: 10; display: flex; align-items: center; gap: 8px; }
+</style>
+<div class="page-fixed pg1">
+  <img class="pg1-bg" src="https://res.cloudinary.com/odysseytraveller/image/fetch/f_auto,q_auto,dpr_auto,r_4,w_765,h_535.5,c_limit/https://cdn.odysseytraveller.com/app/uploads/2018/04/Mizdakhan-Cemetery-Nukus-Uzbekistan.jpg" alt="Registan Samarkand Uzbekistan" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% center;display:block;z-index:0;">
+  <div class="pg1-dark-wash"></div>
+  <div class="pg1-warmth"></div>
+  <div class="pg1-nav">
+    <div class="pg1-nav-right"><span class="pg1-nav-tag">Abroad</span><div class="pg1-nav-dot"></div><span class="pg1-nav-dest">India</span></div>
+  </div>
+  <div class="pg1-body">
+    <div class="pg1-pretag"><div class="pg1-pretag-line"></div><span class="pg1-pretag-txt">Central Asian Education Destination</span></div>
+    <span class="pg1-h1-line1">Your Healthcare Career</span>
+    <span class="pg1-h1-line2">Begins in</span>
+    <span class="pg1-h1-europe">Uzbekistan</span>
+    <p class="pg1-sub">Study MBBS in Uzbekistan with <strong>internationally recognized</strong> medical universities offering affordable tuition fees, modern clinical training, English-medium education, and globally accepted medical degrees.</p>
+  </div>
+  <div class="pg1-stats-bar">
+    <div class="pg1-stat"><span class="pg1-stat-v">Medical</span><span class="pg1-stat-l">Universities</span></div>
+    <div class="pg1-stat"><span class="pg1-stat-v">6 Years</span><span class="pg1-stat-l">MBBS Program</span></div>
+    <div class="pg1-stat"><span class="pg1-stat-v">WHO</span><span class="pg1-stat-l">Listed Universities</span></div>
+    <div class="pg1-stat"><span class="pg1-stat-v">NMC</span><span class="pg1-stat-l">Guidelines Followed</span></div>
+    <div class="pg1-stat"><span class="pg1-stat-v">100%</span><span class="pg1-stat-l">English Medium</span></div>
+  </div>
+  <div class="pg1-nav-bottom-left">
+    <span class="pg1-nav-tag">Study and Succeed in</span>
+    <div class="pg1-nav-dot"></div>
+    <span class="pg1-nav-dest">Uzbekistan</span>
+  </div>
+  <div class="uz-flag-stripe" style="position:absolute;bottom:0;left:0;right:0;z-index:20;"></div>
+</div>
+</section>
+
+<!-- ===================== PAGE 2 — WHY UZBEKISTAN ===================== -->
+<section id="page-2-why-uzbekistan">
+<style>
+.pg2 { position: relative; height: 1123px; width: 794px; margin: 0 auto; background: var(--ivory) !important; overflow: hidden; display: flex; flex-direction: column; box-sizing: border-box; }
+.pg2-photo-inset { position: absolute; top: 60px; right: 50px; width: 300px; height: 420px; border-radius: 150px 150px 18px 18px; overflow: hidden; z-index: 1; box-shadow: 0 4px 20px rgba(10,107,140,0.1); border: 6px solid #FFFFFF; }
+.pg2-photo-inset img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pg2-content { position: relative; z-index: 2; padding: 48px 40px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box; }
+.pg2-top-text { max-width: 310px; margin-bottom: 0; padding-top: 22px; }
+.pg2-h2 { font-family: 'Cormorant Garamond', serif; font-size: 54px; font-weight: 700; color: var(--ink); line-height: 1.05; margin: 0 0 14px; letter-spacing: -0.01em; }
+.pg2-h2 em { font-style: italic; color: var(--forest-2); }
+.pg2-intro { font-size: 13px; line-height: 1.55; color: var(--ink-soft); font-weight: 400; }
+.pg2-cards-wrapper { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px; }
+.pg2-card { background: #FFFFFF !important; border-radius: 16px; padding: 20px 16px; box-shadow: 0 4px 14px rgba(10,107,140,0.05); border: 1.5px solid rgba(10,107,140,0.2); display: flex; flex-direction: column; gap: 10px; box-sizing: border-box; }
+.pg2-card-icon { width: 38px; height: 38px; border-radius: 10px; background: var(--forest-mist) !important; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid rgba(10,107,140,0.14); color: var(--forest); }
+.pg2-card-icon svg { width: 18px; height: 18px; stroke: currentColor; stroke-width: 1.8; }
+.pg2-card-title { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 700; color: var(--ink); line-height: 1.15; }
+.pg2-card-desc { font-size: 11.5px; line-height: 1.45; color: var(--ink-soft); font-weight: 400; }
+.pg2-safety-strip { margin-top: 28px; background: var(--forest) !important; border-radius: 16px; padding: 22px 24px; display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 12px; box-sizing: border-box; box-shadow: 0 2px 8px rgba(10,107,140,0.2); }
+.pg2-safety-text { color: #fff; flex: 1; min-width: 0; max-width: 340px; }
+.pg2-safety-text b { font-family: 'Cormorant Garamond', serif; font-size: 18px; display: block; margin-bottom: 6px; color: var(--forest-light); font-weight: 600; line-height: 1.2; }
+.pg2-safety-text span { font-size: 10.5px; line-height: 1.45; opacity: .75; display: block; }
+.pg2-safety-cities { display: flex; gap: 5px; flex-wrap: nowrap; white-space: nowrap; flex-shrink: 0; justify-content: flex-end; align-items: center; }
+.pg2-safety-city { font-size: 8px; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: var(--gold) !important; padding: 6px 9px; border-radius: 999px; font-weight: 700; display: inline-block; white-space: nowrap; flex-shrink: 0; }
+@media print { .pg2-card, .pg2-photo-inset, .pg2-safety-strip { box-shadow: none !important; -webkit-box-shadow: none !important; } }
+</style>
+<div class="page-fixed pg2">
+  <div class="pg2-photo-inset">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Tashkent_2023.jpg/1280px-Tashkent_2023.jpg" alt="Tashkent Uzbekistan">
+  </div>
+  <div class="pg2-content">
+    <div class="pg2-top-text">
+      <h2 class="pg2-h2">Why Choose<br><em>Uzbekistan?</em></h2>
+      <p class="pg2-intro">Uzbekistan is one of Central Asia's fastest-growing destinations for medical education, offering internationally recognized MBBS programs, affordable tuition fees, modern teaching hospitals, and English-medium instruction. With government medical universities, experienced faculty, and a safe, student-friendly environment, it provides an excellent pathway for aspiring doctors to build successful global healthcare careers.</p>
+    </div>
+    <div class="pg2-cards-wrapper">
+      <div class="pg2-card">
+        <div class="pg2-card-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 21h18M3 7v14M21 7v14M7 7V3h10v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="pg2-card-title">Modern Clinical Training</div>
+        <div class="pg2-card-desc">Practical clinical exposure through university-affiliated teaching hospitals with modern medical facilities.</div>
+      </div>
+      <div class="pg2-card">
+        <div class="pg2-card-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="pg2-card-title">Safe &amp; Student-Friendly</div>
+        <div class="pg2-card-desc">Welcoming culture, affordable lifestyle, and a secure environment for international students.</div>
+      </div>
+      <div class="pg2-card">
+        <div class="pg2-card-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 5h18M3 10h18M3 15h12M3 20h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="pg2-card-title">English-Medium Programs</div>
+        <div class="pg2-card-desc">MBBS taught entirely in English — study without language barriers while learning basic Uzbek or Russian for clinics.</div>
+      </div>
+      <div class="pg2-card">
+        <div class="pg2-card-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" stroke="currentColor" stroke-width="1.5"/><rect x="14" y="3" width="7" height="7" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="14" width="7" height="7" stroke="currentColor" stroke-width="1.5"/><path d="M14 15h7M14 19h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        <div class="pg2-card-title">WHO &amp; NMC </div>
+        <div class="pg2-card-desc">Listed in WDOMS and recognised
+by
+WHO. Universities fully aligned with NMC guidelines</div>
+      </div>
+      <div class="pg2-card">
+        <div class="pg2-card-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.5"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.5"/></svg></div>
+        <div class="pg2-card-title">Indian Student Community</div>
+        <div class="pg2-card-desc">Thousands of Indian students with Indian food options, associations, cultural events, and support services.</div>
+      </div>
+      <div class="pg2-card">
+        <div class="pg2-card-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="pg2-card-title">Affordable Education</div>
+        <div class="pg2-card-desc">High-quality medical education with comparatively affordable tuition fees and living expenses.</div>
+      </div>
+    </div>
+    <div class="pg2-safety-strip">
+      <div class="pg2-safety-text">
+        <b>Growing International Education Destination</b>
+        <span>Population: 3.77 Crores  · Capital: Tashkent · Currency: UZS<br>Uzbek (English used for MBBS). Modern infrastructure, expanding healthcare &amp; strong higher education.</span>
+      </div>
+      <div class="pg2-safety-cities">
+        <span class="pg2-safety-city">Tashkent</span>
+        <span class="pg2-safety-city">Samarkand</span>
+        <span class="pg2-safety-city">Bukhara</span>
+        <span class="pg2-safety-city">Fergana</span>
+        <span class="pg2-safety-city">Andijan</span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+
+<!-- ===================== PAGE 3 — AT A GLANCE ===================== -->
+<section id="page-3-glance">
+<style>
+.pg3, .pg3 * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; color-adjust: exact !important; }
+.pg3 { position: relative; width: 794px; height: 1123px; background: #F7FBFC !important; overflow: hidden; display: flex; flex-direction: column; margin: 0 auto; }
+.pg3-hero { position: relative; height: 460px; overflow: hidden; flex-shrink: 0; background: #061820 !important; margin-bottom: -2px; z-index: 2; }
+.pg3-hero img { width: 100%; height: 100%; object-fit: cover; object-position: center 55%; display: block; border: 0; }
+.pg3-hero-blur-layer { position: absolute; top: 0; left: 0; bottom: 0; width: 75%; background: linear-gradient(to right, rgba(6,24,32,0.88) 0%, rgba(6,24,32,0.82) 55%, rgba(6,24,32,0.45) 78%, rgba(6,24,32,0) 100%) !important; z-index: 1; }
+.pg3-hero-right-fade { position: absolute; top: 0; right: 0; bottom: 0; width: 160px; background: linear-gradient(to right, transparent 0%, rgba(247,251,252,0.25) 45%, rgba(247,251,252,0.6) 100%) !important; z-index: 2; }
+.pg3-hero-bottom-fade { position: absolute; bottom: -3px; left: 0; right: 0; height: 120px; background: linear-gradient(to top, #F7FBFC 0%, rgba(247,251,252,0.97) 22%, rgba(247,251,252,0.6) 52%, rgba(247,251,252,0.18) 80%, transparent 100%) !important; z-index: 3; }
+.pg3-hero-text { position: absolute; top: 0; left: 0; bottom: 0; width: 60%; display: flex; flex-direction: column; justify-content: center; padding: 44px 52px; z-index: 4; }
+.pg3-pre-lbl { font-size: 10px; font-weight: 700; letter-spacing: 0.18em; color: rgba(255,255,255,0.65) !important; text-transform: uppercase; margin-bottom: 13px; }
+.pg3-h2 { font-family: "Cormorant Garamond", serif; font-size: 56px; font-weight: 700; color: #ffffff !important; line-height: 1.05; margin: 0 0 16px; letter-spacing: -0.01em; }
+.pg3-h2 em { font-style: italic; color: #7AD4EC !important; }
+.pg3-intro { font-size: 13.5px; line-height: 1.72; color: rgba(255,255,255,0.88) !important; max-width: 370px; margin: 0 0 20px; }
+.pg3-facts-row { display: grid; grid-template-columns: auto auto; gap: 8px 10px; justify-content: start; position: relative; z-index: 5; }
+.pg3-fact-pill { background: #ffffff !important; border: 1px solid rgba(255,255,255,0.35) !important; border-radius: 999px; padding: 7px 16px; font-size: 11px; font-weight: 600; color: #0C2438 !important; white-space: nowrap; width: fit-content; }
+.pg3-body { flex: 1; display: flex; flex-direction: column; padding: 32px 44px 38px; background: #F7FBFC !important; position: relative; overflow: hidden; margin-top: -2px; z-index: 1; }
+.pg3-vec-layer { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.pg3-vec-grid { position: absolute; inset: 0; background-image: radial-gradient(circle at 1px 1px, rgba(10,107,140,0.045) 1px, transparent 0); background-size: 20px 20px; }
+.pg3-vec-img { position: absolute; pointer-events: none; }
+.pg3-vec-registan { left: -8px; top: -6px; width: 210px; height: auto; opacity: 0.16; }
+.pg3-vec-dome { right: 20px; top: 520px; width: 330px; height: auto; opacity: 0.18; }.pg3-section-title { text-align: center; font-family: "Cormorant Garamond", serif; font-size: 30px; font-weight: 700; color: #0A6B8C !important; margin-bottom: 26px; position: relative; z-index: 2; white-space: nowrap; }
+.pg3-section-title::after { content: ""; display: block; width: 300px; height: 1.5px; background: #0A6B8C !important; border-radius: 2px; margin: 18px auto 0; }
+.pg3-section-title em { color: #0A6B8C !important; font-style: italic; }
+.pg3-cards-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-content: start; position: relative; z-index: 2; flex: 1; }
+.pg3-feat-card { background: #ffffff !important; border-radius: 18px; border: 1.5px solid rgba(10,107,140,0.16) !important; box-shadow: none !important; padding: 22px 24px; display: flex; flex-direction: column; gap: 14px; position: relative; z-index: 2; }
+.pg3-card-head { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid rgba(10,107,140,0.1); }
+.pg3-card-icon { width: 42px; height: 42px; border-radius: 12px; background: rgba(10,107,140,0.07) !important; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+.pg3-card-title { font-family: "Cormorant Garamond", serif; font-size: 22px; font-weight: 700; color: #0A6B8C !important; line-height: 1.2; }
+.pg3-card-desc-item { display: flex; align-items: flex-start; gap: 8px; font-size: 11px; color: #333333 !important; line-height: 1.4; }
+.pg3-card-desc-item strong { color: var(--forest-2); font-weight: 700; }
+.pg3-dot { width: 5px; height: 5px; border-radius: 50%; background: #0A6B8C !important; margin-top: 5px; flex-shrink: 0; }
+.pg3-cost-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.pg3-cost-table td { padding: 12px 0; border-bottom: 1px solid rgba(10,107,140,0.09); color: #333333 !important; vertical-align: middle; }
+.pg3-cost-table td:last-child { text-align: right; font-weight: 700; color: #0A6B8C !important; }
+.pg3-cost-table tr:last-child td { border-bottom: none; padding-top: 16px; }
+.pg3-total-label { font-size: 14px; font-weight: 700; color: #0A6B8C !important; }
+.pg3-total-badge { display: inline-block; background: #EAF7FB !important; border: 1px solid rgba(10,107,140,0.15) !important; border-radius: 8px; padding: 5px 14px; font-size: 14px; font-weight: 700; color: #0A6B8C !important; }
+.pg3-note { font-size: 10px; color: var(--muted); margin-top: 10px; line-height: 1.4; }
+@media print {
+  .pg3 { box-shadow: none !important; }
+  .pg3-feat-card, .pg3-fact-pill { background: #fff !important; box-shadow: none !important; -webkit-box-shadow: none !important; border: 1.5px solid #9fc5d4 !important; }
+  .pg3-vec-img { opacity: 0.14 !important; }
+}
+</style>
+<div class="page-fixed pg3">
+  <div class="pg3-hero">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Registan_01.jpg/1280px-Registan_01.jpg" alt="Uzbekistan">
+    <div class="pg3-hero-blur-layer"></div>
+    <div class="pg3-hero-right-fade"></div>
+    <div class="pg3-hero-bottom-fade"></div>
+    <div class="pg3-hero-text">
+      <div class="pg3-pre-lbl">Central Asia · Emerging Medical Education Destination</div>
+      <h2 class="pg3-h2">Uzbekistan<br><em>At a Glance</em></h2>
+      <p class="pg3-intro">Uzbekistan has become one of the most preferred destinations for students pursuing an international MBBS degree. Home to well-established  Medical Universities, the country offers quality medical education, affordable living, modern teaching hospitals, and a welcoming environment for international students.</p>
+      <div class="pg3-facts-row">
+        <div class="pg3-fact-pill">🇺🇿 International medical Campus</div>
+        <div class="pg3-fact-pill">📍 Capital: Tashkent</div>
+        <div class="pg3-fact-pill">💰 Currency: Uzbekistani Som (UZS)</div>
+        <div class="pg3-fact-pill">👥 Population: 3.77 Crores</div>
+      </div>
+    </div>
+  </div>
+  <div class="pg3-body">
+<div class="pg3-vec-layer" aria-hidden="true"> <div class="pg3-vec-grid"></div> <img class="pg3-vec-img pg3-vec-registan" src="https://previews.123rf.com/images/olleg/olleg1901/olleg190100950/125831900-map-of-uzbekistan-outline-silhouette-of-uzbekistan-map-vector-illustration.jpg" alt=""> <img class="pg3-vec-img pg3-vec-dome" src="https://c8.alamy.com/comp/2JNAD2K/silhouette-skyline-panorama-of-city-of-tashkent-uzbekistan-vector-illustration-2JNAD2K.jpg" alt=""> </div>
+    <div class="pg3-section-title">Country Profile &amp; <em>Student Living Cost</em></div>
+    <div class="pg3-cards-grid">
+      <div class="pg3-feat-card">
+        <div class="pg3-card-head">
+          <div class="pg3-card-icon">🌍</div>
+          <div class="pg3-card-title">Country Profile</div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <div class="pg3-card-desc-item"><div class="pg3-dot"></div><span><strong>Safe &amp; Welcoming:</strong> Friendly people and a peaceful environment for students.</span></div>
+          <div class="pg3-card-desc-item"><div class="pg3-dot"></div><span><strong>Pleasant Climate:</strong> Four distinct seasons with unique cultural experiences year-round.</span></div>
+          <div class="pg3-card-desc-item"><div class="pg3-dot"></div><span><strong>Quality Medical Education:</strong> Classroom learning plus clinical training in teaching hospitals.</span></div>
+          <div class="pg3-card-desc-item"><div class="pg3-dot"></div><span><strong>Affordable Lifestyle:</strong> Excellent value for tuition and everyday expenses.</span></div>
+          <div class="pg3-card-desc-item"><div class="pg3-dot"></div><span><strong>Supportive Student Community:</strong> Indian food, cultural events, and student support services.</span></div>
+          <div class="pg3-card-desc-item"><div class="pg3-dot"></div><span><strong>Modern Healthcare Training:</strong> Clinical exposure under experienced medical professionals.</span></div>
+          <div class="pg3-card-desc-item"><div class="pg3-dot"></div><span><strong>Easy International Connectivity:</strong> Major cities well connected by international flights to India.</span></div>
+          <div class="pg3-card-desc-item"><div class="pg3-dot"></div><span><strong>Global Career Pathways:</strong> Prepare for FMGE/NExT, USMLE, UKMLA/PLAB, AMC &amp; more.</span></div>
+        </div>
+      </div>
+      <div class="pg3-feat-card">
+        <div class="pg3-card-head">
+          <div class="pg3-card-icon">💵</div>
+          <div class="pg3-card-title">Monthly Living Cost</div>
+        </div>
+        <table class="pg3-cost-table">
+          <tr><td>Accommodation</td><td>USD 80–100</td></tr>
+          <tr><td>Food</td><td>USD 50–80</td></tr>
+          <tr><td>Transportation</td><td>USD 5–10</td></tr>
+          <tr><td>Personal Expenses</td><td>USD 20–50</td></tr>
+          <tr><td><span class="pg3-total-label">Total per Month</span></td><td><span class="pg3-total-badge">USD 155–240</span></td></tr>
+        </table>
+        <p class="pg3-note">Living expenses may vary depending on the city, accommodation, and individual lifestyle.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===================== PAGE 4 — STUDENT LIFE ===================== -->
+<section id="page-4-student-life">
+<style>
+.sl-page-inline {
+  width: 794px; height: 1123px; position: relative; overflow: hidden;
+  background: #F0F6F8; margin: 20px auto;
+}
+.sl-bg-full { position: absolute; inset: 0; z-index: 1; }
+.sl-bg-full img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center 40%;
+  display: block; filter: brightness(.9) saturate(1.05);
+}
+.sl-bg-wash {
+  position: absolute; inset: 0; z-index: 2; pointer-events: none;
+  background: linear-gradient(180deg,
+    rgba(255,255,255,0.93) 0%,
+    rgba(255,255,255,0.84) 16%,
+    rgba(255,255,255,0.70) 40%,
+    rgba(255,255,255,0.60) 70%,
+    rgba(255,255,255,0.55) 100%);
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+.sl-title { position: absolute; top: 48px; left: 44px; z-index: 20; }
+.sl-h1-plain {
+  font-family: 'Cormorant Garamond', serif; font-size: 50px; font-weight: 700;
+  color: #0C2438; line-height: 1; letter-spacing: -.01em; display: block;
+}
+.sl-h1-italic {
+  font-family: 'Cormorant Garamond', serif; font-size: 72px; font-weight: 700;
+  font-style: italic; color: #0A6B8C; line-height: .9; letter-spacing: -.02em;
+  display: block; margin-top: -4px;
+}
+.sl-tagline {
+  font-family: 'Dancing Script', cursive; font-size: 19px; font-weight: 600;
+  color: #1A2A3A; opacity: .65; letter-spacing: .03em; display: block; margin-top: 16px;
+}
+/* Bento: varied photo-friendly shapes, no skinny strips
+   +--------+------------------+
+   |        |        2         |
+   |   1    +--------+---------+
+   |        |   3    |    4    |
+   +--------+--------+---------+
+   |     5     |        6      |
+   +-----------+---------------+ */
+.sl-grid {
+  position: absolute; top: 248px; left: 44px; right: 44px; bottom: 48px; z-index: 5;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  grid-template-rows: 1.05fr 1.05fr 1fr;
+  gap: 14px;
+}
+.sl-cell {
+  position: relative; border-radius: 14px; overflow: hidden; background: #fff;
+  border: 3px solid #fff; min-height: 0; min-width: 0;
+  box-shadow: 0 10px 28px rgba(12, 36, 56, 0.14), 0 2px 0 rgba(10, 107, 140, 0.18);
+}
+.sl-cell img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.sl-c1 { grid-column: 1 / 2; grid-row: 1 / 3; }
+.sl-c2 { grid-column: 2 / 4; grid-row: 1 / 2; }
+.sl-c3 { grid-column: 2 / 3; grid-row: 2 / 3; }
+.sl-c4 { grid-column: 3 / 4; grid-row: 2 / 3; }
+.sl-c5 { grid-column: 1 / 2; grid-row: 3 / 4; }
+.sl-c6 { grid-column: 2 / 4; grid-row: 3 / 4; }
+.sl-tag {
+  position: absolute; left: 10px; bottom: 10px; z-index: 6;
+  background: rgba(255,255,255,.97); padding: 7px 12px; border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(12,36,56,.14);
+  font-family: 'Inter', sans-serif; font-size: 9px; font-weight: 700; color: #0A6B8C;
+  letter-spacing: .05em; text-transform: uppercase; white-space: nowrap;
+  border: 1px solid rgba(10,107,140,0.12);
+  max-width: calc(100% - 20px); overflow: hidden; text-overflow: ellipsis;
+}
+@media print {
+  .sl-page-inline { width: 794px !important; height: 1123px !important; margin: 0 !important; page-break-after: always !important; box-shadow: none !important; }
+  .sl-bg-wash {
+    background: linear-gradient(180deg,
+      rgba(255,255,255,0.93) 0%, rgba(255,255,255,0.84) 16%,
+      rgba(255,255,255,0.70) 40%, rgba(255,255,255,0.60) 70%,
+      rgba(255,255,255,0.55) 100%) !important;
+    -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important;
+  }
+  .sl-cell, .sl-tag { box-shadow: none !important; -webkit-box-shadow: none !important; }
+  .sl-cell { border: 3px solid #fff !important; outline: 1px solid #9fc5d4 !important; background: #fff !important; }
+  .sl-tag { background: #fff !important; border: 1px solid #9fc5d4 !important; }
+  .sl-bg-full img { filter: none !important; }
+}
+</style>
+<div class="sl-page-inline">
+  <div class="sl-bg-full">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Avenues_of_Samarkand_03.jpg/1280px-Avenues_of_Samarkand_03.jpg" alt="Uzbekistan scenic">
+  </div>
+  <div class="sl-bg-wash" aria-hidden="true"></div>
+  <div class="sl-title">
+    <span class="sl-h1-plain">Student Life in</span>
+    <span class="sl-h1-italic">Uzbekistan</span>
+    <span class="sl-tagline">Live · Learn · Explore</span>
+  </div>
+  <div class="sl-grid">
+    <div class="sl-cell sl-c1">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Registan_Samarkand_Uzbekistan.JPG/1280px-Registan_Samarkand_Uzbekistan.JPG" alt="Silk Road heritage">
+      <div class="sl-tag">Silk Road Heritage</div>
+    </div>
+    <div class="sl-cell sl-c2">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Tashkent_2023.jpg/1280px-Tashkent_2023.jpg" alt="Modern capital">
+      <div class="sl-tag">Modern Capital Life</div>
+    </div>
+    <div class="sl-cell sl-c3">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Kalon-Ensemble_Buchara.jpg/1280px-Kalon-Ensemble_Buchara.jpg" alt="Historic city">
+      <div class="sl-tag">Historic City Living</div>
+    </div>
+    <div class="sl-cell sl-c4">
+      <img src="/IMG_9918.jpg" alt="Clinical training">
+      <div class="sl-tag">Hands-On Clinical Training</div>
+    </div>
+    <div class="sl-cell sl-c5">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/TTA_campus.jpg/1280px-TTA_campus.jpg" alt="Student friendly">
+      <div class="sl-tag">Student-Friendly Cities</div>
+    </div>
+    <div class="sl-cell sl-c6">
+      <img src="/image copy.png" alt="Affordable living">
+      <div class="sl-tag">Affordable Living</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===================== PAGE 5 — ADMISSION PROCESS ===================== -->
+<section id="page-5-admission">
+<style>
+#page-5-admission .pg {
+  background: var(--ivory) !important;
+  height: 1123px;
+  width: 794px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  font-family: 'Jost', sans-serif;
+  box-sizing: border-box;
+}
+#page-5-admission .pg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(10,107,140,0.025) 0px, rgba(10,107,140,0.025) 1px, transparent 1px, transparent 64px),
+    repeating-linear-gradient(90deg, rgba(10,107,140,0.025) 0px, rgba(10,107,140,0.025) 1px, transparent 1px, transparent 64px);
+  pointer-events: none;
+}
+#page-5-admission .pg-content {
+  position: relative;
+  z-index: 1;
+  padding: 38px 48px 30px;
+  height: 100%;
+  max-height: 1123px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+#page-5-admission .pg-header {
+  flex-shrink: 0;
+  border-bottom: 1.5px solid rgba(10,107,140,0.22);
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+}
+#page-5-admission .pg-eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--forest-2);
+  margin-bottom: 6px;
+}
+#page-5-admission .pg-j-h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.02;
+  margin: 0;
+}
+#page-5-admission .pg-j-h2 em {
+  font-style: italic;
+  color: var(--forest-2);
+}
+#page-5-admission .pg-j-sub {
+  font-size: 12px;
+  color: var(--ink-muted);
+  line-height: 1.45;
+  margin-top: 6px;
+}
+#page-5-admission .pg-elig-row {
+  flex-shrink: 0;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+#page-5-admission .pg-elig-box {
+  flex: 1;
+  background: #FFFFFF !important;
+  border: 1.5px solid rgba(10,107,140,0.18);
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+#page-5-admission .pg-elig-accent {
+  width: 3px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  align-self: stretch;
+  background: var(--forest-2);
+}
+#page-5-admission .pg-elig-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--forest-2);
+  margin-bottom: 6px;
+}
+#page-5-admission .pg-elig-item {
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  line-height: 1.4;
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin-bottom: 4px;
+}
+#page-5-admission .pg-elig-item:last-child { margin-bottom: 0; }
+#page-5-admission .pg-elig-item::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  margin-top: 5px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: var(--forest-2);
+}
+/* One continuous track — no big empty center band */
+#page-5-admission .pg-track {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+#page-5-admission .pg-phase {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1 1 auto;
+}
+#page-5-admission .pg-phase-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 8px;
+  flex-shrink: 0;
+}
+#page-5-admission .pg-phase-tag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--forest);
+  background: var(--ivory-3);
+  border: 1px solid rgba(10,107,140,0.25);
+  border-radius: 20px;
+  padding: 4px 12px;
+  white-space: nowrap;
+}
+#page-5-admission .pg-phase-rule {
+  flex: 1;
+  height: 1px;
+  background: repeating-linear-gradient(90deg, rgba(10,107,140,0.35) 0, rgba(10,107,140,0.35) 4px, transparent 4px, transparent 9px);
+}
+#page-5-admission .pg-steps {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding-left: 34px;
+  gap: 0;
+  flex: 1 1 auto;
+  justify-content: space-evenly; /* distribute remaining height evenly, no center void */
+}
+#page-5-admission .pg-steps::before {
+  content: '';
+  position: absolute;
+  left: 24px;
+  top: 12px;
+  bottom: 12px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--forest-light) 0%, rgba(94,200,224,0.3) 100%);
+}
+#page-5-admission .pg-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0;
+  position: relative;
+}
+#page-5-admission .pg-stamp {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  margin-left: -22px;
+  border-radius: 50%;
+  background: var(--ivory);
+  border: 2px solid var(--forest-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 0 0 3px var(--ivory);
+}
+#page-5-admission .pg-stamp-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--forest);
+  line-height: 1;
+}
+#page-5-admission .pg-card {
+  flex: 1;
+  min-width: 0;
+  background: #fff;
+  border: 1.5px solid rgba(10,107,140,0.18);
+  border-radius: 12px;
+  padding: 13px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  box-sizing: border-box;
+}
+#page-5-admission .pg-card-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.15;
+}
+#page-5-admission .pg-card-desc {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  line-height: 1.35;
+  margin-top: 2px;
+}
+#page-5-admission .pg-card-meta {
+  flex-shrink: 0;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--forest-2);
+  text-align: right;
+  white-space: nowrap;
+  max-width: 110px;
+}
+#page-5-admission .pg-row.is-final .pg-stamp {
+  border-color: var(--gold);
+  background: var(--forest);
+}
+#page-5-admission .pg-row.is-final .pg-stamp-num {
+  color: var(--gold-light);
+}
+#page-5-admission .pg-row.is-final .pg-card {
+  background: var(--forest);
+  border-color: var(--forest);
+}
+#page-5-admission .pg-row.is-final .pg-card-title {
+  color: var(--ivory);
+}
+#page-5-admission .pg-row.is-final .pg-card-desc {
+  color: rgba(251,248,242,0.75);
+}
+#page-5-admission .pg-row.is-final .pg-card-meta {
+  color: var(--gold-light);
+}
+#page-5-admission .pg-divider-gap {
+  height: 10px;
+  flex-shrink: 0;
+}
+@media print {
+  #page-5-admission,
+  #page-5-admission * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    filter: none !important;
+  }
+  #page-5-admission .pg,
+  #page-5-admission .pg-content {
+    overflow: hidden !important;
+    height: 1123px !important;
+  }
+  #page-5-admission .pg-card,
+  #page-5-admission .pg-elig-box {
+    background: #fff !important;
+    border: 1.5px solid #9fc5d4 !important;
+  }
+  #page-5-admission .pg-row.is-final .pg-card {
+    background: var(--forest) !important;
+    border-color: var(--forest) !important;
+  }
+}
+</style>
+<div class="page-fixed pg">
+<div class="pg-content">
+
+  <div class="pg-header">
+    <div class="pg-eyebrow">How To Apply</div>
+    <h2 class="pg-j-h2">MBBS<br><em>Admission Process</em></h2>
+    <p class="pg-j-sub">A clear step-by-step roadmap from documents to your flight to Uzbekistan.</p>
+  </div>
+
+  <div class="pg-elig-row">
+    <div class="pg-elig-box">
+      <div class="pg-elig-accent"></div>
+      <div>
+        <div class="pg-elig-label">MBBS — Eligibility &amp; Documents</div>
+        <div class="pg-elig-item">10+2 with Physics, Chemistry &amp; Biology (min. 50% PCB)</div>
+        <div class="pg-elig-item">NEET qualification (for Indian students)</div>
+        <div class="pg-elig-item">Valid Passport, Plus Two, 10th, Email ID &amp; Passport photos</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pg-track">
+    <div class="pg-phase">
+      <div class="pg-phase-label">
+        <span class="pg-phase-tag">From Home</span>
+        <span class="pg-phase-rule"></span>
+      </div>
+      <div class="pg-steps">
+        <div class="pg-row">
+          <div class="pg-stamp"><span class="pg-stamp-num">1</span></div>
+          <div class="pg-card">
+            <div>
+              <div class="pg-card-title">Collect Documents</div>
+              <div class="pg-card-desc">Plus Two, 10th, Passport, Email ID, Passport-size photo</div>
+            </div>
+            <div class="pg-card-meta">Getting started</div>
+          </div>
+        </div>
+        <div class="pg-row">
+          <div class="pg-stamp"><span class="pg-stamp-num">2</span></div>
+          <div class="pg-card">
+            <div>
+              <div class="pg-card-title">University Admission Procedure</div>
+              <div class="pg-card-desc">Complete the university admission process and required assessment</div>
+            </div>
+            <div class="pg-card-meta">Admission</div>
+          </div>
+        </div>
+        <div class="pg-row">
+          <div class="pg-stamp"><span class="pg-stamp-num">3</span></div>
+          <div class="pg-card">
+            <div>
+              <div class="pg-card-title">Offer Letter</div>
+              <div class="pg-card-desc">After qualifying, receive offer letter within 3 days</div>
+            </div>
+            <div class="pg-card-meta">Confirmed</div>
+          </div>
+        </div>
+        <div class="pg-row">
+          <div class="pg-stamp"><span class="pg-stamp-num">4</span></div>
+          <div class="pg-card">
+            <div>
+              <div class="pg-card-title">Courier Documents</div>
+              <div class="pg-card-desc">Plus Two, Application form, Passport, 5 passport photos to 4inDegree office</div>
+            </div>
+            <div class="pg-card-meta">Paperwork</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pg-divider-gap"></div>
+
+    <div class="pg-phase">
+      <div class="pg-phase-label">
+        <span class="pg-phase-tag">Visa &amp; Travel</span>
+        <span class="pg-phase-rule"></span>
+      </div>
+      <div class="pg-steps">
+        <div class="pg-row">
+          <div class="pg-stamp"><span class="pg-stamp-num">5</span></div>
+          <div class="pg-card">
+            <div>
+              <div class="pg-card-title">Medical Documents</div>
+              <div class="pg-card-desc">Prepare medicals &amp; take originals when travelling (list provided)</div>
+            </div>
+            <div class="pg-card-meta">Pre-travel</div>
+          </div>
+        </div>
+        <div class="pg-row">
+          <div class="pg-stamp"><span class="pg-stamp-num">6</span></div>
+          <div class="pg-card">
+            <div>
+              <div class="pg-card-title">Telex Document</div>
+              <div class="pg-card-desc">Special code from Ministry of Foreign Affairs — issued in 30–40 days</div>
+            </div>
+            <div class="pg-card-meta">30–40 days</div>
+          </div>
+        </div>
+        <div class="pg-row">
+          <div class="pg-stamp"><span class="pg-stamp-num">7</span></div>
+          <div class="pg-card">
+            <div>
+              <div class="pg-card-title">Visa Stamping</div>
+              <div class="pg-card-desc">Visa stamped by the Embassy of Uzbekistan</div>
+            </div>
+            <div class="pg-card-meta">Embassy</div>
+          </div>
+        </div>
+        <div class="pg-row is-final">
+          <div class="pg-stamp"><span class="pg-stamp-num">8</span></div>
+          <div class="pg-card">
+            <div>
+              <div class="pg-card-title">Take Air Ticket</div>
+              <div class="pg-card-desc">Book your flight and begin your journey to Uzbekistan</div>
+            </div>
+            <div class="pg-card-meta">Welcome aboard</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+</section>
+
+
+<!-- ===================== PAGE 6 — MBBS DIVIDER ===================== -->
+<section id="page-6-mbbs-divider">
+<style>
+.pg8-uz { background: var(--ivory) !important; height: 1123px; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: center; padding: 80px 48px; box-sizing: border-box; font-family: 'Jost', sans-serif; }
+.pg8-centerpiece { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; }
+.pg8-image-frame { width: 300px; height: 300px; border-radius: 50%; overflow: hidden; background: #ffffff; border: 8px solid rgba(255,255,255,0.95); box-shadow: 0 2px 0 rgba(10,107,140,0.3), 0 0 0 1px rgba(10,107,140,0.15); margin-bottom: 44px; flex-shrink: 0; }
+.pg8-image-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pg8-main-heading { max-width: 760px; text-align: center; }
+.pg8-mbbs-text { margin: 0; font-family: "Cormorant Garamond", serif; font-size: 102px; font-weight: 700; line-height: 0.95; color: var(--ink); letter-spacing: 0.02em; }
+.pg8-mbbs-sub { display: block; margin-top: 18px; font-size: 15px; font-weight: 600; letter-spacing: 0.34em; text-transform: uppercase; color: var(--forest-2); }
+.pg8-divider { width: 64px; height: 3px; background: var(--forest-2); border-radius: 999px; margin: 32px auto; }
+.pg8-tagline { margin: 0 auto; max-width: 560px; font-family: "Cormorant Garamond", serif; font-size: 26px; font-style: italic; font-weight: 500; line-height: 1.45; color: var(--ink-soft); }
+</style>
+<div class="page-fixed pg8-uz">
+  <div class="pg8-centerpiece">
+    <div class="pg8-image-frame">
+      <img src="https://unitedcanadainc.com/cdn/shop/files/Littmann-stethoscope-classic-III-5620-2.jpg?v=1707837663" alt="MBBS Uzbekistan">
+    </div>
+    <div class="pg8-main-heading">
+      <h1 class="pg8-mbbs-text">M.B.B.S</h1>
+      <span class="pg8-mbbs-sub">Bachelor of Medicine &amp; Bachelor of Surgery</span>
+      <div class="pg8-divider"></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===================== PAGE 7 — TOP UNIVERSITIES ===================== -->
+
+
+
+
+<section id="page-7-universities-mbbs">
+<style>
+/*
+  7-university index — dense, balanced A4 layout
+  Target fill: hero + large cards + strong footer, minimal empty bands
+*/
+.pg7uz {
+  background: #F7FBFC !important;
+  height: 1123px;
+  width: 794px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* Compact but strong hero */
+.pg7uz-hero {
+  height: 255px;
+  position: relative;
+  padding: 26px 34px;
+  flex-shrink: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+.pg7uz-hero-bg-img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: center; z-index: 0; display: block;
+}
+.pg7uz-hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(to right, rgba(8,32,48,0.97) 0%, rgba(8,32,48,0.86) 48%, rgba(8,32,48,0.28) 100%) !important;
+  z-index: 1;
+}
+.pg7uz-hero-content {
+  position: relative; z-index: 2; color: white; max-width: 560px;
+  display: flex; flex-direction: column; align-items: flex-start;
+}
+.pg7uz-h-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 33px; font-weight: 700; color: #FDF8F0;
+  line-height: 1.05; margin: 0 0 10px 0;
+}
+.pg7uz-h-title em { font-style: italic; color: #5EC8E0; }
+.pg7uz-hero-desc-box {
+  background: rgba(255,255,255,0.08);
+  border-left: 3px solid #5EC8E0;
+  padding: 10px 14px;
+  border-radius: 0 10px 10px 0;
+  margin-bottom: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.pg7uz-hero-desc {
+  font-family: 'Jost', sans-serif;
+  font-size: 11.5px; line-height: 1.45;
+  color: rgba(253,248,240,0.92); margin: 0;
+}
+.pg7uz-h-badges {
+  font-size: 8.5px; letter-spacing: .12em; text-transform: uppercase;
+  color: rgba(253,248,240,0.72); font-weight: 600; padding-left: 2px;
+}
+
+/* Cards occupy most of remaining height */
+.pg7uz-mid {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 16px 28px 10px;
+  box-sizing: border-box;
+}
+.pg7uz-grid {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: 1fr 1fr; /* both rows share mid height equally */
+  column-gap: 12px;
+  row-gap: 14px;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  align-content: stretch;
+  position: relative;
+  z-index: 3;
+}
+
+/* Top row — 4 cards fill their row height */
+.pg7uz-card {
+  grid-column: span 3;
+  background: #ffffff !important;
+  border-radius: 13px;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  max-height: 275px; /* prevent absurd stretch if layout shifts */
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  border: 1.5px solid rgba(10,42,58,0.16);
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 6px 16px rgba(12,36,56,0.06);
+}
+/* Bottom row — 3 slightly larger visual weight */
+.pg7uz-card:nth-child(n+5) {
+  grid-column: span 4;
+}
+
+.pg7uz-c-top {
+  position: relative;
+  height: 46%;
+  min-height: 108px;
+  max-height: 128px;
+  flex-shrink: 0;
+  overflow: visible;
+  border-radius: 13px 13px 0 0;
+  z-index: 2;
+}
+.pg7uz-c-top img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 13px 13px 0 0;
+}
+.pg7uz-c-overlay {
+  position: absolute; inset: 0;
+  border-radius: 13px 13px 0 0;
+  background: linear-gradient(to bottom, rgba(10,42,58,0.10) 0%, rgba(10,42,58,0.72) 100%) !important;
+  z-index: 1;
+  pointer-events: none;
+}
+.pg7uz-c-badge {
+  position: absolute; top: 0; left: 10px;
+  background: #0A6B8C !important; color: #fff;
+  padding: 5px 8px; font-size: 8px; font-weight: bold;
+  border-bottom-left-radius: 6px; border-bottom-right-radius: 6px;
+  z-index: 3;
+}
+.pg7uz-c-name {
+  position: absolute; bottom: 22px; left: 0; right: 0;
+  text-align: center; color: #fff;
+  font-family: 'Jost', sans-serif; font-weight: 700; font-size: 11.5px;
+  padding: 0 8px; line-height: 1.2;
+  z-index: 3;
+}
+.pg7uz-c-crest-float {
+  position: absolute;
+  bottom: -17px;
+  left: 50%;
+  margin-left: -17px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid rgba(94,200,224,0.8);
+  background: #fff !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 2px;
+  z-index: 20; /* above white split */
+  box-shadow: 0 2px 8px rgba(12,36,56,0.14);
+}
+.pg7uz-c-crest-float img {
+  width: 100%; height: 100%; object-fit: cover; border-radius: 50%;
+}
+
+.pg7uz-c-mid {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 22px 8px 6px;
+  background: #F7FBFC !important;
+}
+.pg7uz-mid-fee-lbl {
+  font-size: 7px; text-transform: uppercase; letter-spacing: 0.12em;
+  color: #6A8FA0; margin-bottom: 3px; font-weight: 600;
+}
+.pg7uz-mid-fee-val {
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+
+  font-size: 11px;
+
+  font-size: 10.5px !important; font-weight: 700; line-height: 1; color: #0A6B8C;
+}
+
+.pg7uz-c-bot {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 11px 0 12px;
+  text-align: center;
+  background: #fff !important;
+  flex-shrink: 0;
+  border-radius: 0 0 13px 13px;
+  border-top: 1px solid rgba(10,107,140,0.06);
+}
+.pg7uz-c-bot > div { display: flex; flex-direction: column; gap: 2px; }
+.pg7uz-c-bot > div:first-child { border-right: 1px solid rgba(10,107,140,0.12); }
+.pg7uz-c-bot .v { font-size: 11.5px; font-weight: 700; color: #0C2438; }
+.pg7uz-c-bot .l { font-size: 7px; color: #6A8FA0; letter-spacing: 0.08em; text-transform: uppercase; }
+
+/* Stronger bottom strip — fills remaining visual weight */
+.pg7uz-footer-strip {
+  position: relative;
+  margin: 4px 28px 18px;
+  border-radius: 16px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #fff !important;
+  border: 1.5px solid rgba(10,42,58,0.16);
+  flex-shrink: 0;
+  min-height: 150px;
+  box-shadow: 0 4px 14px rgba(12,36,56,0.05);
+}
+.pg7uz-fs-item {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 10px; padding: 24px 12px; text-align: center;
+  border-right: 1px solid rgba(10,42,58,0.1); background: #fff !important;
+}
+.pg7uz-fs-item:last-child { border-right: none; }
+.pg7uz-fs-icon {
+  width: 54px; height: 54px; border-radius: 16px;
+  background: #F7FBFC !important; border: 1px solid rgba(10,107,140,0.15);
+  display: flex; align-items: center; justify-content: center; font-size: 24px;
+}
+.pg7uz-fs-label {
+  font-size: 12.5px; font-weight: 700; letter-spacing: .08em;
+  text-transform: uppercase; color: #0C2438 !important; line-height: 1.25;
+}
+.pg7uz-fs-sub {
+  font-size: 10px; letter-spacing: .04em; text-transform: uppercase;
+  color: #4A8FA8 !important; font-weight: 600;
+}
+
+.pg7uz-mid-fee-val {
+  font-size: 11px !important;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+@media print {
+  .pg7uz, .pg7uz-card, .pg7uz-footer-strip, .pg7uz-c-crest-float {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+  }
+  .pg7uz-card, .pg7uz-footer-strip {
+    background: #fff !important;
+    border: 1.5px solid #9fc5d4 !important;
+  }
+}
+</style>
+
+<div class="page-fixed pg7uz">
+  <div class="pg7uz-hero">
+    <img class="pg7uz-hero-bg-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Tashkent_2023.jpg/1280px-Tashkent_2023.jpg" alt="Uzbekistan">
+    <div class="pg7uz-hero-content">
+      <h2 class="pg7uz-h-title">Top MBBS Universities<br>in <em>Uzbekistan</em></h2>
+      <div class="pg7uz-hero-desc-box">
+        <p class="pg7uz-hero-desc">Uzbek medical universities offer internationally recognised MBBS / MD programmes with English-medium instruction, modern clinical training, and affordable tuition — ideal for Indian students seeking a globally accepted medical degree.</p>
+      </div>
+      <div class="pg7uz-h-badges">Meets NMC Guidelines &nbsp;|&nbsp; WHO Recognised &nbsp;|&nbsp; WDOMS Listed &nbsp;|&nbsp; 7 Top Universities</div>
+    </div>
+  </div>
+
+  <div class="pg7uz-mid">
+    <div class="pg7uz-grid">
+      <div class="pg7uz-card">
+        <div class="pg7uz-c-top">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO5xZcnAX12nw0s6dN5E7dLwQMEbysqqoECG1DYi3EuFn2pSM2Og4wEUI6&s=10" alt="Tashkent State Medical Academy (TSMU)">
+          <div class="pg7uz-c-overlay"></div>
+          <div class="pg7uz-c-badge">01</div>
+          <div class="pg7uz-c-name">Tashkent State Medical<br>Academy (TSMU)</div>
+          <div class="pg7uz-c-crest-float"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9leSgCp7XnInqFBIDp4znkHBP4CBuAB5XaM_tPHX5_aleCqQzh_oylAff&s=10" alt=""></div>
+        </div>
+        <div class="pg7uz-c-mid"><span class="pg7uz-mid-fee-lbl">Tuition Fee</span><span class="pg7uz-mid-fee-val">$3,500/Yr</span></div>
+        <div class="pg7uz-c-bot"><div><span class="v">1919</span><span class="l">ESTD.</span></div><div><span class="v">Tashkent</span><span class="l">Location</span></div></div>
+      </div>
+      <div class="pg7uz-card">
+        <div class="pg7uz-c-top">
+          <img src="https://avatars.mds.yandex.net/get-altay/4508101/2a000001793d33c2d5df780fb9238bde47bb/orig" alt="Kimyo International University School of Medicine (KIU)">
+          <div class="pg7uz-c-overlay"></div>
+          <div class="pg7uz-c-badge">02</div>
+          <div class="pg7uz-c-name">Kimyo International University<br>School of Medicine (KIU)</div>
+          <div class="pg7uz-c-crest-float"><img src="https://yt3.googleusercontent.com/-rFdWs0Yb_ScKwzdYsz-e0nby6-ZSim_5SpjqLho-SRXZvXPjXk44nw3GnSqQXl2DkJwTmfs9is=s900-c-k-c0x00ffffff-no-rj" alt=""></div>
+        </div>
+        <div class="pg7uz-c-mid"><span class="pg7uz-mid-fee-lbl">Tuition Fee</span><span class="pg7uz-mid-fee-val">$3,500/Yr</span></div>
+        <div class="pg7uz-c-bot"><div><span class="v">2018</span><span class="l">ESTD.</span></div><div><span class="v">Tashkent</span><span class="l">Location</span></div></div>
+      </div>
+      <div class="pg7uz-card">
+        <div class="pg7uz-c-top">
+          <img src="https://www.sammu.uz/upload/images/67c043abd567a-67c043abd567b-67c043abd567c-67c043abd567d.webp?ver=5" alt="Samarkand State Medical University (SSMU)">
+          <div class="pg7uz-c-overlay"></div>
+          <div class="pg7uz-c-badge">03</div>
+          <div class="pg7uz-c-name">Samarkand State Medical<br>University (SSMU)</div>
+          <div class="pg7uz-c-crest-float"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOcvSybaREYsmWMY09sGt1A1gMRLVNVfYsIFpergDBhQ&s=10" alt=""></div>
+        </div>
+        <div class="pg7uz-c-mid"><span class="pg7uz-mid-fee-lbl">Tuition Fee</span><span class="pg7uz-mid-fee-val">$3,500/Yr</span></div>
+        <div class="pg7uz-c-bot"><div><span class="v">1930</span><span class="l">ESTD.</span></div><div><span class="v">Samarkand</span><span class="l">Location</span></div></div>
+      </div>
+      <div class="pg7uz-card">
+        <div class="pg7uz-c-top">
+          <img src="https://universityinsights.in/wp-content/uploads/2024/12/1-Bukhara-State-Medical-Institute.webp" alt="Bukhara State Medical University (BSMU)">
+          <div class="pg7uz-c-overlay"></div>
+          <div class="pg7uz-c-badge">04</div>
+          <div class="pg7uz-c-name">Bukhara State Medical<br>University (BSMU)</div>
+          <div class="pg7uz-c-crest-float"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtvnAXgYRRalKcJHvWJ_RTINqt0XnEOa_3evL5_BbsQQ&s=10" alt=""></div>
+        </div>
+        <div class="pg7uz-c-mid"><span class="pg7uz-mid-fee-lbl">Tuition Fee</span><span class="pg7uz-mid-fee-val">$3,200/Yr</span></div>
+        <div class="pg7uz-c-bot"><div><span class="v">1990</span><span class="l">ESTD.</span></div><div><span class="v">Bukhara</span><span class="l">Location</span></div></div>
+      </div>
+      <div class="pg7uz-card">
+        <div class="pg7uz-c-top">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/ANDIJON_TIBBIYOT_INSTITUTI.jpg" alt="Andijan State Medical Institute (ASMI)">
+          <div class="pg7uz-c-overlay"></div>
+          <div class="pg7uz-c-badge">05</div>
+          <div class="pg7uz-c-name">Andijan State Medical<br>Institute (ASMI)</div>
+          <div class="pg7uz-c-crest-float"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjhx9uTu6s6Gu1YmY1DkuDIoX7Nmh_DRi1BU5kSQE5A5b4EVYglMDESBzY&s=10" alt=""></div>
+        </div>
+        <div class="pg7uz-c-mid"><span class="pg7uz-mid-fee-lbl">Tuition Fee</span><span class="pg7uz-mid-fee-val">$3,500/Yr</span></div>
+        <div class="pg7uz-c-bot"><div><span class="v">1955</span><span class="l">ESTD.</span></div><div><span class="v">Andijan</span><span class="l">Location</span></div></div>
+      </div>
+      <div class="pg7uz-card">
+        <div class="pg7uz-c-top">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjimWV0NgwY79F6yakL0IyqWqQD50zIJf7aeTRRovSgJ7d9h1gayWYgrg&s=10" alt="Impuls Medical Institute">
+          <div class="pg7uz-c-overlay"></div>
+          <div class="pg7uz-c-badge">06</div>
+          <div class="pg7uz-c-name">Impuls Medical<br>Institute</div>
+          <div class="pg7uz-c-crest-float"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRplcvz6RvBB9Dcacw9YJsotRmPBJemT27bxjYwgUrKw&s=10" alt=""></div>
+        </div>
+        <div class="pg7uz-c-mid"><span class="pg7uz-mid-fee-lbl">Tuition Fee</span><span class="pg7uz-mid-fee-val">$2,800/Yr</span></div>
+        <div class="pg7uz-c-bot"><div><span class="v">2019</span><span class="l">ESTD.</span></div><div><span class="v">Namangan</span><span class="l">Location</span></div></div>
+      </div>
+      <div class="pg7uz-card">
+        <div class="pg7uz-c-top">
+          <img src="https://fmiph.uz/wp-content/uploads/2023/05/fergana-medical-institute-of-public-health.jpg" alt="Fergana Medical Institute of Public Health">
+          <div class="pg7uz-c-overlay"></div>
+          <div class="pg7uz-c-badge">07</div>
+          <div class="pg7uz-c-name">Fergana Medical Institute<br>of Public Health</div>
+          <div class="pg7uz-c-crest-float"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrq8KwdgNROkCxYHIFsErK_qP1pTRb5ruHe4UcXiBoMmYIL_tYK24Rs8s&s=10" alt=""></div>
+        </div>
+        <div class="pg7uz-c-mid"><span class="pg7uz-mid-fee-lbl">Tuition Fee</span><span class="pg7uz-mid-fee-val">$3,600/Yr</span></div>
+        <div class="pg7uz-c-bot"><div><span class="v">1992</span><span class="l">ESTD.</span></div><div><span class="v">Fergana</span><span class="l">Location</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pg7uz-footer-strip">
+    <div class="pg7uz-fs-item"><span class="pg7uz-fs-icon">🏛️</span><span class="pg7uz-fs-label">WHO / WDOMS</span><span class="pg7uz-fs-sub">Listed Universities</span></div>
+    <div class="pg7uz-fs-item"><span class="pg7uz-fs-icon">⚕️</span><span class="pg7uz-fs-label">Meets NMC Guidelines</span><span class="pg7uz-fs-sub">National Medical Commission</span></div>
+    <div class="pg7uz-fs-item"><span class="pg7uz-fs-icon">💵</span><span class="pg7uz-fs-label">Affordable Tuition</span><span class="pg7uz-fs-sub">Budget-Friendly Education</span></div>
+  </div>
+</div>
+</section>
+
+
+<section id="page-8-tma" class="uni-detail-page">
+  <div class="estd-label-box"><span class="estd-txt">ESTD</span><span class="estd-yr">1919</span></div>
+  <div class="uni-hero">
+    <div class="hero-img-container"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO5xZcnAX12nw0s6dN5E7dLwQMEbysqqoECG1DYi3EuFn2pSM2Og4wEUI6&s=10" alt="Tashkent State Medical Academy (TSMU)"></div>
+    <div class="hero-text-overlay">
+      <span class="uni-pre-lbl">FEATURED UNIVERSITY · MBBS</span>
+      <h2 class="uni-main-h">Tashkent State Medical<br>Academy (TSMU)</h2>
+      <div class="uni-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Tashkent, Uzbekistan</div>
+    </div>
+  </div>
+  <div class="uni-info-container" style="flex-direction: column; overflow: hidden;">
+    <div class="stats-col" style="flex: none; padding: 14px 18px 0; width: 100%;">
+      <div class="stats-inner-box" style="display: grid; grid-template-columns: repeat(5, 1fr); border-radius: 10px;">
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Tuition Fee</span><span class="s-val">USD 3,500/Yr</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Duration</span><span class="s-val">6 YEARS</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Medium</span><span class="s-val">ENGLISH</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Programme</span><span class="s-val" style="font-size: 10px; line-height: 1.2;">MD (MBBS Eq.)</span></div>
+        </div>
+          <div class="stat-tile" style="border-right: none; border-bottom: none; padding: 12px;">
+            <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <div class="s-text-wrap"><span class="s-label">NMC</span><span class="s-val" style="font-size: 9.5px; line-height: 1.15;">Meet NMC Guidelines</span></div>
+          </div>
+      </div>
+    </div>
+    <div class="about-col" style="padding: 16px 22px 18px; width: 100%;">
+      <h4>About the Programme</h4>
+      <p><strong>Tashkent State Medical Academy (TSMU)</strong> is one of Uzbekistan's oldest and most prestigious <strong>government medical universities</strong>, offering a <strong>6-year English-medium MD (MBBS Equivalent) programme</strong>. Located in the capital city of Tashkent, the university provides excellent clinical exposure through leading government teaching hospitals, modern medical infrastructure, and an internationally recognised curriculum.</p>
+    </div>
+  </div>
+  <div class="feature-header-text" style="text-align: center; margin-top: 8px; margin-bottom: 8px; width: 100%; display: flex; align-items: center; justify-content: center; padding: 0 40px; box-sizing: border-box;">
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+    <h4 style="margin: 0 15px; font-size: 12px; font-weight: 700; color: var(--forest-2); letter-spacing: 4px; text-transform: uppercase; white-space: nowrap; line-height: 1;">Key Points</h4>
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+  </div>
+  <div class="feature-grid"><div class="feat-card"><b>Government Medical University</b></div><div class="feat-card"><b>WHO Listed</b></div><div class="feat-card"><b>University Hostel</b></div><div class="feat-card"><b>English Medium</b></div><div class="feat-card"><b>High Clinical Exposure</b></div><div class="feat-card"><b>Capital City Advantage</b></div></div>
+  <div class="fee-block">
+    <div class="fee-header-text"><h4>Fee Structure — MD (MBBS Equivalent)</h4></div>
+    <table class="fee-table-main">
+      <thead><tr><th>Academic Year</th><th>Tuition Fee (USD)</th><th>Living Expenses</th><th>Total Estimate</th></tr></thead>
+      <tbody><tr><td>1st Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr><tr><td>2nd Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr><tr><td>3rd Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr><tr><td>4th Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr><tr><td>5th Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr><tr><td>6th Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr></tbody>
+    </table>
+  </div>
+  <div class="accred-strip"><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>Oldest Medical University</b><span>Since 1919</span></div>
+      </div><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>Modern Infra Structure</b><span>Advanced campus facilities</span></div>
+      </div><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>Small Intake</b><span>Focused student batches</span></div>
+      </div><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>Tough Interview</b><span>Selective admission process</span></div>
+      </div></div>
+</section>
+
+
+<section id="page-9-kiut" class="uni-detail-page">
+  <div class="estd-label-box"><span class="estd-txt">ESTD</span><span class="estd-yr">2021</span></div>
+  <div class="uni-hero">
+    <div class="hero-img-container"><img src="https://avatars.mds.yandex.net/get-altay/4508101/2a000001793d33c2d5df780fb9238bde47bb/orig" alt="Kimyo International University School of Medicine (KIU)"></div>
+    <div class="hero-text-overlay">
+      <span class="uni-pre-lbl">PRIVATE UNIVERSITY · GENERAL MEDICINE</span>
+      <h2 class="uni-main-h">Kimyo International University<br>School of Medicine (KIU)</h2>
+      <div class="uni-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Tashkent, Uzbekistan</div>
+    </div>
+  </div>
+  <div class="uni-info-container" style="flex-direction: column; overflow: hidden;">
+    <div class="stats-col" style="flex: none; padding: 14px 18px 0; width: 100%;">
+      <div class="stats-inner-box" style="display: grid; grid-template-columns: repeat(5, 1fr); border-radius: 10px;">
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Tuition Fee</span><span class="s-val">USD 3,500/Yr</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Duration</span><span class="s-val">6 YEARS</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Medium</span><span class="s-val">ENGLISH</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Programme</span><span class="s-val" style="font-size: 10px; line-height: 1.2;">General Medicine</span></div>
+        </div>
+          <div class="stat-tile" style="border-right: none; border-bottom: none; padding: 12px;">
+            <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <div class="s-text-wrap"><span class="s-label">NMC</span><span class="s-val" style="font-size: 9.5px; line-height: 1.15;">Meet NMC Guidelines</span></div>
+          </div>
+      </div>
+    </div>
+    <div class="about-col" style="padding: 16px 22px 18px; width: 100%;">
+      <h4>About the Programme</h4>
+      <p><strong>Kimyo International University School of Medicine (KIU)</strong> offers a <strong>6-year English-medium General Medicine programme</strong> designed to prepare competent medical professionals through modern medical education, simulation-based learning, clinical training, and a one-year internship. The curriculum follows international standards and includes <strong>USMLE preparation</strong>, providing students with opportunities for global medical careers. Kimyo University, in collaboration with <strong>GSL Medical College, Andhra Pradesh</strong>, offers cadaver dissection, clinical internships, and hospital observation programs.</p>
+    </div>
+  </div>
+  <div class="feature-header-text" style="text-align: center; margin-top: 8px; margin-bottom: 8px; width: 100%; display: flex; align-items: center; justify-content: center; padding: 0 40px; box-sizing: border-box;">
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+    <h4 style="margin: 0 15px; font-size: 12px; font-weight: 700; color: var(--forest-2); letter-spacing: 4px; text-transform: uppercase; white-space: nowrap; line-height: 1;">Key Points</h4>
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+  </div>
+  
+  <div class="feature-grid"><div class="feat-card"><b>USMLE / FMGE Guidance</b></div><div class="feat-card"><b>300-Bed University Hospital</b></div><div class="feat-card"><b>ECTS-Based European Curriculum</b></div><div class="feat-card"><b>Indian Faculty</b></div><div class="feat-card"><b>GSL Indian Professor Classes</b></div><div class="feat-card"><b>ECFMG</b></div><div class="feat-card"><b>Capital City</b></div><div class="feat-card"><b>Research Support</b></div><div class="feat-card"><b>Cadaver Dissection Training in India During Vacation</b></div><div class="feat-card"><b>Early Clinical Exposure</b></div><div class="feat-card"><b>Students From Different Countries</b></div><div class="feat-card"><b>Continuous Assessment</b></div></div>
+  <div class="fee-block">
+    <div class="fee-header-text"><h4>Fee Structure — General Medicine</h4></div>
+    <table class="fee-table-main fee-table-5col">
+      <thead><tr><th>Academic Year</th><th>Tuition Fee (USD)</th><th>Development Fund</th><th>Living Expenses</th><th>Total Estimate</th></tr></thead>
+      <tbody><tr><td>1st Year</td><td>$3,500</td><td>$200</td><td>$1,500</td><td class="total-hl">$5,200</td></tr><tr><td>2nd Year</td><td>$3,500</td><td>$200</td><td>$1,500</td><td class="total-hl">$5,200</td></tr><tr><td>3rd Year</td><td>$3,500</td><td>$200</td><td>$1,500</td><td class="total-hl">$5,200</td></tr><tr><td>4th Year</td><td>$3,500</td><td>$200</td><td>$1,500</td><td class="total-hl">$5,200</td></tr><tr><td>5th Year</td><td>$3,500</td><td>$200</td><td>$1,500</td><td class="total-hl">$5,200</td></tr><tr><td>6th Year</td><td>$3,500</td><td>$200</td><td>$1,500</td><td class="total-hl">$5,200</td></tr></tbody>
+    </table>
+  </div>
+  <div class="accred-strip kiu-accred"><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>University Hospital</b><span>In-house clinical training</span></div></div><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>Student Portal</b><span>Digital academic support</span></div></div><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>USMLE Qualified Teacher</b><span>Exam-focused faculty</span></div></div><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>Hostel with Self Cooking</b><span>Independent kitchen facility</span></div></div></div>
+</section>
+
+
+<section id="page-10-ssmu" class="uni-detail-page">
+  <div class="estd-label-box"><span class="estd-txt">ESTD</span><span class="estd-yr">1930</span></div>
+  <div class="uni-hero">
+    <div class="hero-img-container"><img src="https://www.sammu.uz/upload/images/67c043abd567a-67c043abd567b-67c043abd567c-67c043abd567d.webp?ver=5" alt="Samarkand State Medical University (SSMU)"></div>
+    <div class="hero-text-overlay">
+      <span class="uni-pre-lbl">GOVERNMENT UNIVERSITY · GENERAL MEDICINE</span>
+      <h2 class="uni-main-h">Samarkand State<br>Medical University (SSMU)</h2>
+      <div class="uni-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Samarkand, Uzbekistan</div>
+    </div>
+  </div>
+  <div class="uni-info-container" style="flex-direction: column; overflow: hidden;">
+    <div class="stats-col" style="flex: none; padding: 14px 18px 0; width: 100%;">
+      <div class="stats-inner-box" style="display: grid; grid-template-columns: repeat(5, 1fr); border-radius: 10px;">
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Tuition Fee</span><span class="s-val">USD 3,500/Yr</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Duration</span><span class="s-val">6 YEARS</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Medium</span><span class="s-val">ENGLISH</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Programme</span><span class="s-val" style="font-size: 10px; line-height: 1.2;">General Medicine</span></div>
+        </div>
+          <div class="stat-tile" style="border-right: none; border-bottom: none; padding: 12px;">
+            <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <div class="s-text-wrap"><span class="s-label">NMC</span><span class="s-val" style="font-size: 9.5px; line-height: 1.15;">Meet NMC Guidelines</span></div>
+          </div>
+      </div>
+    </div>
+    <div class="about-col" style="padding: 16px 22px 18px; width: 100%;">
+      <h4>About the Programme</h4>
+      <p>Samarkand State Medical University (SSMU) is one of Uzbekistan's oldest and most prestigious <strong>government medical universities</strong>, offering a <strong>6-year English-medium General Medicine programme</strong>. The curriculum combines strong theoretical education with extensive clinical training in affiliated teaching hospitals, preparing graduates for international medical careers and global licensing examinations.</p>
+    </div>
+  </div>
+  <div class="feature-header-text" style="text-align: center; margin-top: 8px; margin-bottom: 8px; width: 100%; display: flex; align-items: center; justify-content: center; padding: 0 40px; box-sizing: border-box;">
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+    <h4 style="margin: 0 15px; font-size: 12px; font-weight: 700; color: var(--forest-2); letter-spacing: 4px; text-transform: uppercase; white-space: nowrap; line-height: 1;">Key Points</h4>
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+  </div>
+  <div class="feature-grid"><div class="feat-card"><b>Government Medical University</b></div><div class="feat-card"><b>WDOMS Listed</b></div><div class="feat-card"><b>University Hostel</b></div><div class="feat-card"><b>Indian Faculty</b></div><div class="feat-card"><b>Easy Interview</b></div><div class="feat-card"><b>September Intake</b></div></div>
+  <div class="fee-block">
+    <div class="fee-header-text"><h4>Fee Structure — General Medicine</h4></div>
+    <table class="fee-table-main fee-table-5col">
+      <thead><tr><th>Academic Year</th><th>Tuition Fee (USD)</th><th>Development Fund</th><th>Living Expenses</th><th>Total Estimate</th></tr></thead>
+      <tbody><tr><td>1st Year</td><td>$3,500</td><td>$650</td><td>$1,500</td><td class="total-hl">$5,650</td></tr><tr><td>2nd Year</td><td>$3,500</td><td>$650</td><td>$1,500</td><td class="total-hl">$5,650</td></tr><tr><td>3rd Year</td><td>$3,500</td><td>$650</td><td>$1,500</td><td class="total-hl">$5,650</td></tr><tr><td>4th Year</td><td>$3,500</td><td>$650</td><td>$1,500</td><td class="total-hl">$5,650</td></tr><tr><td>5th Year</td><td>$3,500</td><td>$650</td><td>$1,500</td><td class="total-hl">$5,650</td></tr><tr><td>6th Year</td><td>$3,500</td><td>$650</td><td>$1,500</td><td class="total-hl">$5,650</td></tr></tbody>
+    </table>
+  </div>
+  <div class="accred-strip"><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>International Recog.</b><span>NMC, WHO, ECFMG</span></div>
+      </div><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>Quality Accreditation</b><span>ECAQA & AMEE member</span></div>
+      </div><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>Third Most Populated</b><span>Major city advantage</span></div>
+      </div><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>Compulsory Mess</b><span>Hostel dining included</span></div>
+      </div></div>
+</section>
+
+
+<section id="page-11-bsmu" class="uni-detail-page">
+  <div class="estd-label-box"><span class="estd-txt">ESTD</span><span class="estd-yr">1990</span></div>
+  <div class="uni-hero">
+    <div class="hero-img-container"><img src="https://universityinsights.in/wp-content/uploads/2024/12/1-Bukhara-State-Medical-Institute.webp" alt="Bukhara State<br>Medical University"></div>
+    <div class="hero-text-overlay">
+      <span class="uni-pre-lbl">GOVERNMENT UNIVERSITY · GENERAL MEDICINE</span>
+      <h2 class="uni-main-h">Bukhara State Medical<br>University (BSMU)</h2>
+      <div class="uni-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Bukhara, Uzbekistan</div>
+    </div>
+  </div>
+  <div class="uni-info-container" style="flex-direction: column; overflow: hidden;">
+    <div class="stats-col" style="flex: none; padding: 14px 18px 0; width: 100%;">
+      <div class="stats-inner-box" style="display: grid; grid-template-columns: repeat(5, 1fr); border-radius: 10px;">
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Tuition Fee</span><span class="s-val">USD 3,200/Yr</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Duration</span><span class="s-val">6 YEARS</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Medium</span><span class="s-val">ENGLISH</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Programme</span><span class="s-val" style="font-size: 10px; line-height: 1.2;">General Medicine</span></div>
+        </div>
+          <div class="stat-tile" style="border-right: none; border-bottom: none; padding: 12px;">
+            <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <div class="s-text-wrap"><span class="s-label">NMC</span><span class="s-val" style="font-size: 9.5px; line-height: 1.15;">Meet NMC Guidelines</span></div>
+          </div>
+      </div>
+    </div>
+    <div class="about-col" style="padding: 16px 22px 18px; width: 100%;">
+      <h4>About the Programme</h4>
+      <p>Bukhara State Medical University (BSMU) is a leading <strong>government medical university</strong> in the historic city of Bukhara, offering a <strong>6-year English-medium General Medicine (MBBS Equivalent) programme</strong>. The university combines quality medical education with practical clinical training through government teaching hospitals, modern laboratories, and a student-friendly learning environment.</p>
+    </div>
+  </div>
+  <div class="feature-header-text" style="text-align: center; margin-top: 8px; margin-bottom: 8px; width: 100%; display: flex; align-items: center; justify-content: center; padding: 0 40px; box-sizing: border-box;">
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+    <h4 style="margin: 0 15px; font-size: 12px; font-weight: 700; color: var(--forest-2); letter-spacing: 4px; text-transform: uppercase; white-space: nowrap; line-height: 1;">Key Points</h4>
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+  </div>
+  <div class="feature-grid"><div class="feat-card"><b>Government Medical University</b></div><div class="feat-card"><b>A 9-Hour Journey from the Capital</b></div><div class="feat-card"><b>WDOMS Listed</b></div><div class="feat-card"><b>English Medium</b></div><div class="feat-card"><b>On-Campus Hostel</b></div><div class="feat-card"><b>Strong FMGE Performance</b></div></div>
+  <div class="fee-block">
+    <div class="fee-header-text"><h4>Fee Structure — General Medicine</h4></div>
+    <table class="fee-table-main fee-table-5col">
+      <thead><tr><th>Academic Year</th><th>Tuition Fee (USD)</th><th>Development Fund</th><th>Living Expenses</th><th>Total Estimate</th></tr></thead>
+      <tbody><tr><td>1st Year</td><td>$3,200</td><td>$400</td><td>$1,500</td><td class="total-hl">$5,100</td></tr><tr><td>2nd Year</td><td>$3,200</td><td>$400</td><td>$1,500</td><td class="total-hl">$5,100</td></tr><tr><td>3rd Year</td><td>$3,200</td><td>$400</td><td>$1,500</td><td class="total-hl">$5,100</td></tr><tr><td>4th Year</td><td>$3,200</td><td>$400</td><td>$1,500</td><td class="total-hl">$5,100</td></tr><tr><td>5th Year</td><td>$3,200</td><td>$400</td><td>$1,500</td><td class="total-hl">$5,100</td></tr><tr><td>6th Year</td><td>$3,200</td><td>$400</td><td>$1,500</td><td class="total-hl">$5,100</td></tr></tbody>
+    </table>
+  </div>
+  <div class="accred-strip"><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>Less Living Expense</b><span>Affordable city lifestyle</span></div>
+      </div><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>Clinical Training</b><span>Govt hospitals & labs</span></div>
+      </div><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>Remote Campus</b><span>Peaceful study environment</span></div>
+      </div><div class="accred-item">
+        <div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <div class="accred-txt"><b>FMGE Focus</b><span>Strong exam preparation</span></div>
+      </div></div>
+</section>
+
+
+<section id="page-12-asmi" class="uni-detail-page">
+  <div class="estd-label-box"><span class="estd-txt">ESTD</span><span class="estd-yr">1955</span></div>
+  <div class="uni-hero">
+    <div class="hero-img-container"><img src="https://avatars.mds.yandex.net/get-altay/12595784/2a0000018f6b9b5a55d93ec581e4b596d071/L_height" alt="Andijan State Medical Institute (ASMI)"></div>
+    <div class="hero-text-overlay">
+      <span class="uni-pre-lbl">GOVERNMENT UNIVERSITY · GENERAL MEDICINE</span>
+      <h2 class="uni-main-h">Andijan State Medical<br>Institute (ASMI)</h2>
+      <div class="uni-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Andijan, Uzbekistan</div>
+    </div>
+  </div>
+  <div class="uni-info-container" style="flex-direction: column; overflow: hidden;">
+    <div class="stats-col" style="flex: none; padding: 14px 18px 0; width: 100%;">
+      <div class="stats-inner-box" style="display: grid; grid-template-columns: repeat(5, 1fr); border-radius: 10px;">
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Tuition Fee</span><span class="s-val">USD 3,500/Yr</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Duration</span><span class="s-val">5+1 YEARS</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Medium</span><span class="s-val">ENGLISH</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Programme</span><span class="s-val" style="font-size: 10px; line-height: 1.2;">General Medicine</span></div>
+        </div>
+          <div class="stat-tile" style="border-right: none; border-bottom: none; padding: 12px;">
+            <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <div class="s-text-wrap"><span class="s-label">NMC</span><span class="s-val" style="font-size: 9.5px; line-height: 1.15;">Meet NMC Guidelines</span></div>
+          </div>
+      </div>
+    </div>
+    <div class="about-col" style="padding: 16px 22px 18px; width: 100%;">
+      <h4>About the Programme</h4>
+      <p>Andijan State Medical Institute (ASMI) is a <strong>government medical university</strong> established in <strong>1955</strong>, offering a <strong>5+1 year English-medium General Medicine (MBBS Equivalent) programme</strong>. The university provides theoretical education and practical clinical training through its own teaching hospital and affiliated healthcare facilities, preparing students for careers in medicine.</p>
+    </div>
+  </div>
+  <div class="feature-header-text" style="text-align: center; margin-top: 8px; margin-bottom: 8px; width: 100%; display: flex; align-items: center; justify-content: center; padding: 0 40px; box-sizing: border-box;">
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+    <h4 style="margin: 0 15px; font-size: 12px; font-weight: 700; color: var(--forest-2); letter-spacing: 4px; text-transform: uppercase; white-space: nowrap; line-height: 1;">Key Points</h4>
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+  </div>
+  <div class="feature-grid"><div class="feat-card"><b>Government Medical University</b></div><div class="feat-card"><b>Remote City</b></div><div class="feat-card"><b>A 6-Hour Journey from the Capital</b></div><div class="feat-card"><b>Compulsory Mess</b></div><div class="feat-card"><b>Hostel with Attached Bathroom</b></div><div class="feat-card"><b>Low Population</b></div></div>
+  <div class="fee-block">
+    <div class="fee-header-text"><h4>Fee Structure — General Medicine</h4></div>
+    <table class="fee-table-main">
+      <thead><tr><th>Academic Year</th><th>Tuition Fee (USD)</th><th>Living Expenses</th><th>Total Estimate</th></tr></thead>
+      <tbody><tr><td>1st Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr><tr><td>2nd Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr><tr><td>3rd Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr><tr><td>4th Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr><tr><td>5th Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr><tr><td>6th Year</td><td>$3,500</td><td>$1,500</td><td class="total-hl">$5,000</td></tr></tbody>
+    </table>
+  </div>
+  <div class="accred-strip"><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>Remote City</b><span>Away from capital rush</span></div></div><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>Compulsory Mess</b><span>Hostel dining included</span></div></div><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>Attached Bathroom Hostel</b><span>Student-friendly living</span></div></div><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>Low Population</b><span>Peaceful study environment</span></div></div></div>
+</section>
+
+
+<section id="page-13-impuls" class="uni-detail-page">
+  <div class="estd-label-box"><span class="estd-txt">ESTD</span><span class="estd-yr">2019</span></div>
+  <div class="uni-hero">
+    <div class="hero-img-container"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjimWV0NgwY79F6yakL0IyqWqQD50zIJf7aeTRRovSgJ7d9h1gayWYgrg&s=10" alt="Impuls Medical Institute"></div>
+    <div class="hero-text-overlay">
+      <span class="uni-pre-lbl">MODERN CAMPUS · MBBS</span>
+      <h2 class="uni-main-h">Impuls Medical<br>Institute</h2>
+      <div class="uni-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Namangan, Uzbekistan</div>
+    </div>
+  </div>
+  <div class="uni-info-container" style="flex-direction: column; overflow: hidden;">
+    <div class="stats-col" style="flex: none; padding: 14px 18px 0; width: 100%;">
+      <div class="stats-inner-box" style="display: grid; grid-template-columns: repeat(5, 1fr); border-radius: 10px;">
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Tuition Fee</span><span class="s-val">USD 2,800/Yr</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Duration</span><span class="s-val">6 YEARS</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Medium</span><span class="s-val">ENGLISH</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Programme</span><span class="s-val" style="font-size: 10px; line-height: 1.2;">MBBS (Gen. Med.)</span></div>
+        </div>
+          <div class="stat-tile" style="border-right: none; border-bottom: none; padding: 12px;">
+            <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <div class="s-text-wrap"><span class="s-label">NMC</span><span class="s-val" style="font-size: 9.5px; line-height: 1.15;">Meet NMC Guidelines</span></div>
+          </div>
+      </div>
+    </div>
+    <div class="about-col" style="padding: 16px 22px 18px; width: 100%;">
+      <h4>About the Programme</h4>
+      <p>Impuls Medical Institute offers a <strong>6-year English-medium MBBS programme</strong> designed in accordance with <strong>NMC guidelines</strong> and aligned with international medical education standards. The university provides modern infrastructure, simulation-based clinical training, and a student-friendly environment, making it an excellent choice for international students, particularly from India.</p>
+    </div>
+  </div>
+  <div class="feature-header-text" style="text-align: center; margin-top: 8px; margin-bottom: 8px; width: 100%; display: flex; align-items: center; justify-content: center; padding: 0 40px; box-sizing: border-box;">
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+    <h4 style="margin: 0 15px; font-size: 12px; font-weight: 700; color: var(--forest-2); letter-spacing: 4px; text-transform: uppercase; white-space: nowrap; line-height: 1;">Key Points</h4>
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+  </div>
+  <div class="feature-grid"><div class="feat-card"><b>Lowest Fee</b></div><div class="feat-card"><b>Tashkent City</b></div><div class="feat-card"><b>University Hostel</b></div><div class="feat-card"><b>English Medium</b></div><div class="feat-card"><b>Modern Simulation Labs</b></div><div class="feat-card"><b>Indian Student Friendly</b></div></div>
+  <div class="fee-block">
+    <div class="fee-header-text"><h4>Fee Structure — MBBS</h4></div>
+    <table class="fee-table-main">
+      <thead><tr><th>Academic Year</th><th>Tuition Fee (USD)</th><th>Living Expenses</th><th>Total Estimate</th></tr></thead>
+      <tbody><tr><td>1st Year</td><td>$2,800</td><td>$1,500</td><td class="total-hl">$4,300</td></tr><tr><td>2nd Year</td><td>$2,800</td><td>$1,500</td><td class="total-hl">$4,300</td></tr><tr><td>3rd Year</td><td>$2,800</td><td>$1,500</td><td class="total-hl">$4,300</td></tr><tr><td>4th Year</td><td>$2,800</td><td>$1,500</td><td class="total-hl">$4,300</td></tr><tr><td>5th Year</td><td>$2,800</td><td>$1,500</td><td class="total-hl">$4,300</td></tr><tr><td>6th Year</td><td>$2,800</td><td>$1,500</td><td class="total-hl">$4,300</td></tr></tbody>
+    </table>
+  </div>
+  <div class="accred-strip"><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>Lowest Fee</b><span>Most affordable option</span></div></div><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>Tashkent City</b><span>Capital city location</span></div></div><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>University Hostel</b><span>On-campus accommodation</span></div></div><div class="accred-item"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>Indian-Friendly</b><span>Hostels, mess, support</span></div></div></div>
+</section>
+
+<!-- ===================== PAGE — GLOBAL LICENSING ===================== -->
+<section id="page-13b-fmiph" class="uni-detail-page">
+  <div class="estd-label-box"><span class="estd-txt">ESTD</span><span class="estd-yr">1992</span></div>
+  <div class="uni-hero">
+    <div class="hero-img-container"><img src="https://fmiph.uz/wp-content/uploads/2023/05/fergana-medical-institute-of-public-health.jpg" alt="Fergana Medical Institute of Public Health"></div>
+    <div class="hero-text-overlay">
+      <span class="uni-pre-lbl">GOVERNMENT MEDICAL INSTITUTE · GENERAL MEDICINE</span>
+      <h2 class="uni-main-h">Fergana Medical Institute<br>of Public Health</h2>
+      <div class="uni-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Fergana, Uzbekistan</div>
+    </div>
+  </div>
+  <div class="uni-info-container" style="flex-direction: column; overflow: hidden;">
+    <div class="stats-col" style="flex: none; padding: 14px 18px 0; width: 100%;">
+      <div class="stats-inner-box" style="display: grid; grid-template-columns: repeat(5, 1fr); border-radius: 10px;">
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Tuition Fee</span><span class="s-val">USD 3,600/Yr</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Duration</span><span class="s-val">6 YEARS</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Medium</span><span class="s-val">ENGLISH</span></div>
+        </div>
+        <div class="stat-tile" style="border-right: 1px solid #E8F0F4; border-bottom: none; padding: 12px;">
+          <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="s-text-wrap"><span class="s-label">Programme</span><span class="s-val" style="font-size: 10px; line-height: 1.2;">General Medicine</span></div>
+        </div>
+          <div class="stat-tile" style="border-right: none; border-bottom: none; padding: 12px;">
+            <div class="s-icon-shell"><svg viewBox="-2 -2 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <div class="s-text-wrap"><span class="s-label">NMC</span><span class="s-val" style="font-size: 9.5px; line-height: 1.15;">Meet NMC Guidelines</span></div>
+          </div>
+      </div>
+    </div>
+    <div class="about-col" style="padding: 16px 22px 18px; width: 100%;">
+      <h4>About the Programme</h4>
+      <p>Fergana Medical Institute of Public Health (FMIPH) is a <strong>government medical institute</strong> located in Fergana, Uzbekistan. The institute offers a <strong>6-year English-medium General Medicine programme</strong> designed in accordance with international medical education standards. Students receive a strong foundation in basic medical sciences along with extensive clinical exposure through affiliated government hospitals. The curriculum prepares graduates for international licensing examinations and global medical careers.</p>
+    </div>
+  </div>
+  <div class="feature-header-text" style="text-align: center; margin-top: 8px; margin-bottom: 8px; width: 100%; display: flex; align-items: center; justify-content: center; padding: 0 40px; box-sizing: border-box;">
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+    <h4 style="margin: 0 15px; font-size: 12px; font-weight: 700; color: var(--forest-2); letter-spacing: 4px; text-transform: uppercase; white-space: nowrap; line-height: 1;">Key Points</h4>
+    <div style="flex: 1; height: 1px; background-color: var(--forest-2); opacity: 0.3;"></div>
+  </div>
+  <div class="feature-grid"><div class="feat-card"><b>GOVERNMENT MEDICAL UNIVERSITY</b></div><div class="feat-card"><b>WHO LISTED</b></div><div class="feat-card"><b>WDOMS LISTED</b></div><div class="feat-card"><b>Remote City</b></div><div class="feat-card"><b>ECFMG Accredited</b></div><div class="feat-card"><b>Limited Public Transport Access</b></div></div>
+  <div class="fee-block">
+    <div class="fee-header-text"><h4>Fee Structure — General Medicine</h4></div>
+    <table class="fee-table-main">
+      <thead><tr><th>Academic Year</th><th>Tuition Fee (USD)</th><th>Living Expenses</th><th>Total Estimate</th></tr></thead>
+      <tbody><tr><td>1st Year</td><td>$3,600</td><td>$1,500</td><td class="total-hl">$5,100</td></tr><tr><td>2nd Year</td><td>$3,600</td><td>$1,500</td><td class="total-hl">$5,100</td></tr><tr><td>3rd Year</td><td>$3,600</td><td>$1,500</td><td class="total-hl">$5,100</td></tr><tr><td>4th Year</td><td>$3,600</td><td>$1,500</td><td class="total-hl">$5,100</td></tr><tr><td>5th Year</td><td>$3,600</td><td>$1,500</td><td class="total-hl">$5,100</td></tr><tr><td>6th Year</td><td>$3,600</td><td>$1,500</td><td class="total-hl">$5,100</td></tr></tbody>
+    </table>
+  </div>
+  <div class="accred-strip fmiph-accred" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:16px 18px;margin:8px 36px 16px;width:auto;"><div class="accred-item" style="justify-content:center;min-width:0;"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>International Recog.</b><span>NMC, WHO, ECFMG</span></div></div><div class="accred-item" style="justify-content:center;min-width:0;"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>ECFMG Accredited</b><span>Global pathway ready</span></div></div><div class="accred-item" style="justify-content:center;min-width:0;"><div class="accred-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><div class="accred-txt"><b>Clinical Excellence</b><span>Govt teaching hospitals</span></div></div></div>
+</section>
+<section id="page-14-licensing">
+<style>
+.pg13uz { background: #F0F6F8 !important; height: 1123px; width: 794px; position: relative; overflow: hidden; display: flex; flex-direction: column; font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; box-sizing: border-box; margin: 0 auto; }
+.pg13uz-hero { height: 430px; width: 794px; position: relative; overflow: hidden; flex-shrink: 0; }
+.pg13uz-hero-bg-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; z-index: 0; display: block; }
+.pg13uz-hero-overlay { position: absolute; inset: 0; background: linear-gradient(110deg, rgba(6,24,32,0.97) 0%, rgba(8,32,48,0.88) 40%, rgba(14,70,95,0.40) 100%) !important; z-index: 1; }
+.pg13uz-hero-inner { position: relative; z-index: 2; padding: 45px 52px 25px; height: 100%; display: flex; flex-direction: column; justify-content: flex-start; box-sizing: border-box; }
+.pg13uz-title { font-family: 'Cormorant Garamond', serif; font-size: 46px; font-weight: 700; color: #F2F5F0; line-height: 1.0; margin-bottom: 20px; }
+.pg13uz-title em { font-style: italic; color: #5EC8E0; }
+.pg13uz-subtitle-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.pg13uz-sub-badge { display: flex; align-items: center; gap: 6px; background: rgba(18,135,173,0.18) !important; border: 1px solid rgba(30,163,199,0.35); border-radius: 30px; padding: 4px 12px; }
+.pg13uz-sub-badge-dot { width: 5px; height: 5px; border-radius: 50%; background: #5EC8E0 !important; }
+.pg13uz-sub-badge-txt { font-size: 8px; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; color: rgba(230,247,252,0.85); }
+.pg13uz-hero-desc { margin-top: 24px; font-size: 11.5px; line-height: 1.6; color: rgba(242,245,240,0.85); max-width: 690px; font-weight: 400; text-align: justify; }
+.pg13uz-hero-desc strong { color: #5EC8E0; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; font-size: 10.5px; display: inline-block; margin-bottom: 4px; }
+.pg13uz-grid { padding: 24px 52px; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; height: 474px; box-sizing: border-box; flex-shrink: 0; }
+.pg13uz-card { background: #FFFFFF !important; border: 1.5px solid rgba(18,135,173,0.2); border-radius: 16px; box-shadow: 0 1px 0 rgba(10,107,140,0.2); overflow: hidden; display: flex; flex-direction: column; position: relative; height: 212px; box-sizing: border-box; }
+.pg13uz-card::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #1287AD, #5EC8E0, rgba(244,245,240,0)) !important; opacity: 0.75; }
+.pg13uz-card-body { padding: 20px; display: flex; align-items: center; gap: 16px; flex: 1; }
+.pg13uz-flag-wrap { flex-shrink: 0; width: 54px; height: 54px; border-radius: 50%; background: #EAF7FB !important; border: 1px solid rgba(18,135,173,0.22); display: flex; align-items: center; justify-content: center; font-size: 28px; }
+.pg13uz-card-info { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.pg13uz-card-country { font-size: 7.5px; font-weight: 700; letter-spacing: .25em; text-transform: uppercase; color: #7A9580; margin-bottom: 4px; }
+.pg13uz-card-exam { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; color: #0A6B8C; line-height: 1.0; margin-bottom: 6px; }
+.pg13uz-card-desc { font-size: 11.5px; color: #2A3830; line-height: 1.45; font-weight: 400; }
+.pg13uz-card-footer { padding: 8px 20px 12px; border-top: 1px solid rgba(18,135,173,0.10); display: flex; align-items: center; gap: 6px; background: rgba(234,247,251,0.18) !important; }
+.pg13uz-card-pill { display: inline-flex; align-items: center; gap: 4px; background: rgba(18,135,173,0.07) !important; border: 1px solid rgba(18,135,173,0.18); border-radius: 20px; padding: 3px 8px; font-size: 7.5px; font-weight: 600; color: #0A6B8C; letter-spacing: 0.05em; }
+.pg13uz-card-pill-dot { width: 3px; height: 3px; border-radius: 50%; background: #1287AD !important; }
+.pg13uz-bottom { margin-top: auto; width: 794px; height: 191px; background: linear-gradient(135deg, #061820 0%, #0A2A3A 50%, #0E3A50 100%) !important; padding: 22px 32px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(30,163,199,0.25); overflow: hidden; box-sizing: border-box; flex-shrink: 0; }
+.pg13uz-bottom-quote { font-family: 'Cormorant Garamond', serif; font-size: 17px; font-style: italic; color: #EFF5EE; line-height: 1.4; }
+.pg13uz-bottom-sub { font-size: 9.5px; color: rgba(200,230,240,0.45); margin-top: 6px; letter-spacing: 0.02em; }
+</style>
+<div class="page-fixed pg13uz">
+  <div class="pg13uz-hero">
+    <img class="pg13uz-hero-bg-img" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?fm=jpg&q=92&w=1400" alt="Global">
+    <div class="pg13uz-hero-overlay"></div>
+    <div class="pg13uz-hero-inner">
+      <div class="pg13uz-title">Global Licensing<br><em>Pathways</em></div>
+      <div class="pg13uz-subtitle-row">
+        <div class="pg13uz-sub-badge"><div class="pg13uz-sub-badge-dot"></div><span class="pg13uz-sub-badge-txt">One Degree · World Access</span></div>
+        <div class="pg13uz-sub-badge"><div class="pg13uz-sub-badge-dot"></div><span class="pg13uz-sub-badge-txt">FMGE · USMLE · PLAB · AMC</span></div>
+        <div class="pg13uz-sub-badge"><div class="pg13uz-sub-badge-dot"></div><span class="pg13uz-sub-badge-txt">4+ Pathways</span></div>
+      </div>
+      <div class="pg13uz-hero-desc">
+        <strong>Global Licensing Pathways</strong><br>
+        An MBBS / MD degree from a recognised Uzbekistan medical university can open diverse international career opportunities. Depending on the destination country, graduates can pursue licensing pathways such as FMGE/NExT (India), USMLE (USA), UKMLA/PLAB (UK), AMC (Australia), and other country-specific exams — subject to local regulations and the chosen institution's recognition status.
+      </div>
+    </div>
+  </div>
+  <div class="pg13uz-grid">
+    <div class="pg13uz-card">
+      <div class="pg13uz-card-body">
+        <div class="pg13uz-flag-wrap">🇮🇳</div>
+        <div class="pg13uz-card-info">
+          <div class="pg13uz-card-country">India Practice</div>
+          <div class="pg13uz-card-exam">FMGE / NExT</div>
+          <div class="pg13uz-card-desc">Qualify FMGE/NExT and practice medicine across India, subject to NMC/FMGL compliance for your chosen university.</div>
+        </div>
+      </div>
+      <div class="pg13uz-card-footer">
+        <div class="pg13uz-card-pill"><div class="pg13uz-card-pill-dot"></div>NMC Pathway</div>
+        <div class="pg13uz-card-pill"><div class="pg13uz-card-pill-dot"></div>NEXT Ready</div>
+      </div>
+    </div>
+    <div class="pg13uz-card">
+      <div class="pg13uz-card-body">
+        <div class="pg13uz-flag-wrap">🇺🇸</div>
+        <div class="pg13uz-card-info">
+          <div class="pg13uz-card-country">USA Practice</div>
+          <div class="pg13uz-card-exam">USMLE</div>
+          <div class="pg13uz-card-desc">Clear USMLE steps and pursue residency pathways in the United States, where university ECFMG eligibility applies.</div>
+        </div>
+      </div>
+      <div class="pg13uz-card-footer">
+        <div class="pg13uz-card-pill"><div class="pg13uz-card-pill-dot"></div>ECFMG Track</div>
+        <div class="pg13uz-card-pill"><div class="pg13uz-card-pill-dot"></div>Steps 1, 2 &amp; 3</div>
+      </div>
+    </div>
+    <div class="pg13uz-card">
+      <div class="pg13uz-card-body">
+        <div class="pg13uz-flag-wrap">🇬🇧</div>
+        <div class="pg13uz-card-info">
+          <div class="pg13uz-card-country">UK Practice</div>
+          <div class="pg13uz-card-exam">PLAB / UKMLA</div>
+          <div class="pg13uz-card-desc">Pass PLAB / UKMLA requirements and take the next step toward a UK medical career with GMC registration pathways.</div>
+        </div>
+      </div>
+      <div class="pg13uz-card-footer">
+        <div class="pg13uz-card-pill"><div class="pg13uz-card-pill-dot"></div>GMC Path</div>
+        <div class="pg13uz-card-pill"><div class="pg13uz-card-pill-dot"></div>NHS Career</div>
+      </div>
+    </div>
+    <div class="pg13uz-card">
+      <div class="pg13uz-card-body">
+        <div class="pg13uz-flag-wrap">🌏</div>
+        <div class="pg13uz-card-info">
+          <div class="pg13uz-card-country">Global Practice</div>
+          <div class="pg13uz-card-exam" style="font-size:24px;">AMC · &amp; Beyond</div>
+          <div class="pg13uz-card-desc">Explore medical opportunities in Australia, the Middle East, and other countries through recognised licensing exams.</div>
+        </div>
+      </div>
+      <div class="pg13uz-card-footer">
+        <div class="pg13uz-card-pill"><div class="pg13uz-card-pill-dot"></div>AMC Australia</div>
+        <div class="pg13uz-card-pill"><div class="pg13uz-card-pill-dot"></div>Global Options</div>
+      </div>
+    </div>
+  </div>
+  <div class="pg13uz-bottom">
+    <div>
+      <div class="pg13uz-bottom-quote"><strong>Your Degree. Your Future.</strong> One internationally oriented MD / MBBS from Uzbekistan — and multiple pathways to build a global healthcare career.</div>
+      <div class="pg13uz-bottom-sub">Global Education Partner · Trusted by Indian Families · 4inDegree</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ===================== PAGE — BACK COVER ===================== -->
+<section id="page-15-final">
+<style>
+.pg16uz { background: var(--ivory) !important; width: 794px; height: 1123px; position: relative; overflow: hidden; display: flex; flex-direction: column; font-family: "Jost", sans-serif; color: var(--ink); }
+.pg16uz-content-wrap { display: flex; flex-direction: column; height: 100%; }
+.pg16uz-top { padding: 80px 70px 36px; text-align: center; }
+.pg16uz-pretag { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.45em; text-transform: uppercase; color: var(--forest-2); margin-bottom: 16px; }
+.pg16uz-h1 { font-family: "Cormorant Garamond", serif; font-size: 54px; font-weight: 700; line-height: 1.15; margin: 0; position: relative; }
+.pg16uz-h1 span { color: var(--forest-2); font-style: italic; }
+.pg16uz-h1::after { content: ""; position: absolute; left: 50%; bottom: -22px; transform: translateX(-50%); width: 100px; height: 2px; background: var(--forest-2); }
+.pg16uz-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 0 70px; margin-top: 60px; }
+.pg16uz-card { background: #FFFFFF; border-radius: 20px; padding: 32px 18px; text-align: center; border: 1.5px solid rgba(10,107,140,0.18); box-shadow: 0 1px 0 rgba(10,107,140,0.2); }
+.pg16uz-card-icon-shell { width: 48px; height: 48px; margin: 0 auto 14px; border-radius: 50%; background: var(--forest-mist); display: flex; align-items: center; justify-content: center; color: var(--forest); }
+.pg16uz-card-icon-shell svg { width: 24px; height: 24px; stroke: currentColor; overflow: visible; }
+.pg16uz-card-title { margin: 0; font-family: "Cormorant Garamond", serif; font-size: 18px; font-weight: 700; line-height: 1.3; color: var(--ink); }
+.pg16uz-bottom-panel { flex: 1; margin-top: 60px; background: linear-gradient(135deg, var(--forest), var(--forest-2)); border-radius: 40px 40px 0 0; display: flex; align-items: center; justify-content: center; padding: 54px 70px; position: relative; overflow: hidden; }
+.pg16uz-bottom-panel::before { content: ""; position: absolute; width: 400px; height: 400px; border-radius: 50%; background: rgba(255,255,255,0.05); top: -180px; right: -120px; }
+.pg16uz-bottom-panel::after { content: ""; position: absolute; width: 280px; height: 280px; border-radius: 50%; background: rgba(255,255,255,0.04); bottom: -100px; left: -90px; }
+.pg16uz-bottom-panel .gold-arc { position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, transparent, var(--gold), transparent); opacity: 0.5; }
+.pg16uz-cta { position: relative; z-index: 2; text-align: center; max-width: 620px; }
+.pg16uz-cta h2 { margin: 0 0 22px; font-family: "Cormorant Garamond", serif; font-size: 40px; font-weight: 700; color: #FFFFFF; line-height: 1.2; }
+.pg16uz-cta p { margin: 0; font-size: 15px; line-height: 1.75; color: rgba(255,255,255,0.92); }
+</style>
+<div class="page-fixed pg16uz">
+  <div class="pg16uz-content-wrap">
+    <div class="pg16uz-top">
+      <span class="pg16uz-pretag">Take the Next Step</span>
+      <h1 class="pg16uz-h1">Your Journey to <span>Asia</span><br>Starts Here</h1>
+    </div>
+    <div class="pg16uz-grid">
+      <div class="pg16uz-card">
+        <div class="pg16uz-card-icon-shell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg></div>
+        <h3 class="pg16uz-card-title">Asian / European<br>Degree</h3>
+      </div>
+      <div class="pg16uz-card">
+        <div class="pg16uz-card-icon-shell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></div>
+        <h3 class="pg16uz-card-title">Affordable<br>Education</h3>
+      </div>
+      <div class="pg16uz-card">
+        <div class="pg16uz-card-icon-shell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3 class="pg16uz-card-title">Safe<br>Environment</h3>
+      </div>
+      <div class="pg16uz-card">
+        <div class="pg16uz-card-icon-shell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
+        <h3 class="pg16uz-card-title">Global<br>Recognition</h3>
+      </div>
+      <div class="pg16uz-card">
+        <div class="pg16uz-card-icon-shell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2c-1.5 0-3 1.5-4 3L11 9H7l-3 3 3 2 1 1 2 3 3-3v-4l4-6c1.5-1 3-2.5 3-4z"/><path d="M14 9l4 4"/><path d="m3 21 2-2"/></svg></div>
+        <h3 class="pg16uz-card-title">International<br>Career Pathway</h3>
+      </div>
+      <div class="pg16uz-card">
+        <div class="pg16uz-card-icon-shell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <h3 class="pg16uz-card-title">MBBS<br>Programmes</h3>
+      </div>
+    </div>
+    <div class="pg16uz-bottom-panel">
+      <div class="uz-flag-stripe" style="position:absolute;top:0;left:0;right:0;z-index:5;"></div>
+      <div class="gold-arc"></div>
+      <div class="pg16uz-cta">
+        <h2>Study in Uzbekistan. Study with Confidence.</h2>
+        <p>MBBS | Healthcare Programs — Begin your journey toward an internationally recognised Asian degree and a successful global healthcare career.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<style>
+@media print {
+  @page { size: A4 portrait; margin: 0 !important; }
+  html, body { margin: 0 !important; padding: 0 !important; background: #fff !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  .page, .page-fixed, .uni-detail-page, section {
+    margin: 0 auto !important; box-shadow: none !important;
+    page-break-inside: avoid !important; break-inside: avoid !important;
+    page-break-after: always !important; break-after: page !important;
+    overflow: hidden !important;
+  }
+  body > section:last-of-type,
+  body > section:last-of-type .page-fixed,
+  #page-15-final, #page-15-final .pg16uz {
+    page-break-after: avoid !important; break-after: auto !important;
+  }
+}
+</style>
+
+<style id="chrome-print-grey-box-killer">
+/* Screen: soft shadows OK */
+@media screen {
+  .pg2-card, .pg3-feat-card, .pg7uz-card, .feat-card, .uni-info-container,
+  .pg7uz-footer-strip, .pg16uz-card, .pg13uz-card, .pg-card, .pg-elig-box,
+  .pg3-fact-pill, .sl-cell, .fee-table-main, .stats-inner-box {
+    box-shadow: 0 8px 22px rgba(12, 36, 56, 0.10), 0 2px 0 rgba(10, 107, 140, 0.16);
+  }
+}
+/* Print: Chrome turns box-shadow into grey rectangles — remove completely */
+@media print {
+  html, body, *, *::before, *::after {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    text-shadow: none !important;
+    filter: none !important;
+    -webkit-filter: none !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+  .pg2-card, .pg3-feat-card, .pg7uz-card, .feat-card, .uni-info-container,
+  .pg-card, .pg-elig-box, .pg16uz-card, .pg13uz-card, .sl-cell, .pg3-fact-pill,
+  .fee-table-main, .stats-inner-box, .sl-tag, .pg7uz-footer-strip {
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    background: #ffffff !important;
+  }
+  .pg2-card, .pg3-feat-card, .pg7uz-card, .feat-card, .uni-info-container,
+  .pg-card, .pg-elig-box, .pg16uz-card, .pg13uz-card, .sl-cell {
+    border: 1.5px solid #9fc5d4 !important;
+  }
+  .pg3-fact-pill, .sl-tag {
+    border: 1px solid #9fc5d4 !important;
+  }
+  .fee-table-main th { background: #0A6B8C !important; color: #fff !important; }
+  .fee-table-main td { background: #fff !important; }
+  .fee-table-main .total-hl { background: #EAF7FB !important; color: #0A6B8C !important; }
+  .page, .page-fixed, .uni-detail-page, .sl-page-inline {
+    box-shadow: none !important;
+  }
+}
+</style>
+
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a19984f54c3eb297',t:'MTc4Mzc5MDg1MQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+<style id="uni-detail-compact-fees">
+  /*
+    University detail pages (TMA, KIUT, SSMU, BSMU, ASMI, Impuls)
+    Fee structure is vertically centered in the free space so
+    top gap (under Key Points) and bottom gap (above accred strip)
+    stay equal.
+  */
+  .uni-detail-page {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    height: 1123px !important;
+    overflow: hidden !important;
+  }
+
+  .uni-detail-page .uni-hero {
+    height: 318px !important;
+    flex-shrink: 0 !important;
+  }
+  .uni-detail-page .uni-main-h {
+    font-size: 42px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .uni-detail-page .uni-info-container {
+    margin: -34px 36px 0 !important;
+    flex-shrink: 0 !important;
+  }
+  .uni-detail-page .stats-col {
+    padding: 14px 18px 0 !important;
+  }
+  .uni-detail-page .stat-tile {
+    padding: 15px 12px !important;
+  }
+  .uni-detail-page .about-col {
+    padding: 18px 24px 18px !important;
+  }
+  .uni-detail-page .about-col h4 {
+    margin-bottom: 8px !important;
+    font-size: 16px !important;
+  }
+  .uni-detail-page .about-col p {
+    margin: 0 !important;
+    font-size: 11.5px !important;
+    line-height: 1.6 !important;
+  }
+
+  .uni-detail-page .feature-header-text {
+    margin-top: 12px !important;
+    margin-bottom: 8px !important;
+    flex-shrink: 0 !important;
+  }
+  .uni-detail-page .feature-grid {
+    padding: 4px 36px 6px !important;
+    gap: 10px !important;
+    flex-shrink: 0 !important;
+  }
+  .uni-detail-page .feat-card {
+    min-height: 42px !important;
+    padding: 12px 8px !important;
+  }
+  .uni-detail-page .feat-card b {
+    font-size: 8.5px !important;
+  }
+
+  /* Free band between Key Points and bottom strip */
+  .uni-detail-page .fee-block {
+    flex: 1 1 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important; /* equal space above + below fee structure */
+    padding: 8px 36px !important;
+    margin: 0 !important;
+    gap: 8px !important;
+    min-height: 0 !important;
+  }
+  .uni-detail-page .fee-header-text {
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+  }
+  .uni-detail-page .fee-header-text h4 {
+    margin: 0 0 8px 0 !important;
+    font-size: 18px !important;
+  }
+  .uni-detail-page .fee-table-main {
+    width: 100% !important;
+    flex-shrink: 0 !important;
+  }
+  .uni-detail-page .fee-table-main th {
+    padding: 12px 12px !important;
+    font-size: 8.5px !important;
+  }
+  .uni-detail-page .fee-table-main td {
+    padding: 11px 12px !important;
+    font-size: 12px !important;
+  }
+
+  /* Bottom strip stays at page base */
+  .uni-detail-page .accred-strip {
+    margin: 0 36px 18px !important;
+    padding: 18px 18px !important;
+    flex-shrink: 0 !important;
+    border-radius: 14px !important;
+  }
+  .uni-detail-page .accred-icon {
+    width: 30px !important;
+    height: 30px !important;
+  }
+  .uni-detail-page .accred-txt b {
+    font-size: 8.5px !important;
+  }
+  .uni-detail-page .accred-txt span {
+    font-size: 7.5px !important;
+  }
+
+  @media print {
+    .uni-detail-page {
+      height: 1123px !important;
+      box-shadow: none !important;
+    }
+    .uni-detail-page .fee-block,
+    .uni-detail-page .accred-strip,
+    .uni-detail-page .feat-card,
+    .uni-detail-page .uni-info-container {
+      box-shadow: none !important;
+      -webkit-box-shadow: none !important;
+    }
+  }
+</style>
+
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a1b0b91ff9646115',t:'MTc4NDAzNDE2MA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a1beeecc8c99b2b1',t:'MTc4NDE4MzE1OQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+<style id="fee-table-5col-css">
+  .fee-table-main.fee-table-5col {
+    table-layout: fixed;
+    width: 100%;
+  }
+  .fee-table-main.fee-table-5col th,
+  .fee-table-main.fee-table-5col td {
+    font-size: 10px !important;
+    padding: 9px 8px !important;
+    word-break: break-word;
+  }
+  .fee-table-main.fee-table-5col th {
+    font-size: 7.5px !important;
+    letter-spacing: 0.03em !important;
+    line-height: 1.25 !important;
+  }
+  .uni-detail-page .fee-table-main.fee-table-5col th {
+    padding: 10px 8px !important;
+    font-size: 7.5px !important;
+  }
+  .uni-detail-page .fee-table-main.fee-table-5col td {
+    padding: 10px 8px !important;
+    font-size: 11px !important;
+  }
+</style>
+
+
+<style id="stats-5col-nmc">
+  .uni-detail-page .stats-inner-box {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  }
+  .uni-detail-page .stat-tile {
+    padding: 12px 8px !important;
+    gap: 8px !important;
+  }
+  .uni-detail-page .s-label {
+    font-size: 6.5px !important;
+  }
+  .uni-detail-page .s-val {
+    font-size: 10px !important;
+    line-height: 1.15 !important;
+  }
+  .uni-detail-page .s-icon-shell {
+    width: 24px !important;
+    height: 24px !important;
+  }
+</style>
+
+
+<style id="fmiph-3accred-fit">
+  #page-13b-fmiph .accred-strip.fmiph-accred {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    padding: 16px 18px !important;
+    margin: 8px 36px 16px !important;
+    align-items: center !important;
+  }
+  #page-13b-fmiph .accred-strip.fmiph-accred .accred-item {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+  #page-13b-fmiph .accred-strip.fmiph-accred .accred-icon {
+    width: 30px !important;
+    height: 30px !important;
+    flex-shrink: 0 !important;
+  }
+  #page-13b-fmiph .accred-strip.fmiph-accred .accred-txt {
+    min-width: 0 !important;
+  }
+  #page-13b-fmiph .accred-strip.fmiph-accred .accred-txt b {
+    font-size: 8px !important;
+    line-height: 1.2 !important;
+    white-space: normal !important;
+  }
+  #page-13b-fmiph .accred-strip.fmiph-accred .accred-txt span {
+    font-size: 7.2px !important;
+    line-height: 1.25 !important;
+    white-space: normal !important;
+  }
+</style>
+
+
+
+
+<style id="kiu-9keys-6accred">
+  /* KIU only — match other university detail pages */
+  #page-9-kiut.uni-detail-page {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    height: 1123px !important;
+    overflow: hidden !important;
+  }
+
+  /* Same hero scale family as other detail pages */
+  #page-9-kiut .uni-hero {
+    height: 300px !important;
+    flex-shrink: 0 !important;
+  }
+  #page-9-kiut .uni-main-h {
+    font-size: 36px !important;
+    line-height: 0.98 !important;
+    margin-bottom: 10px !important;
+  }
+  #page-9-kiut .uni-info-container {
+    margin: -34px 36px 0 !important;
+    flex-shrink: 0 !important;
+  }
+  #page-9-kiut .stats-col {
+    padding: 12px 16px 0 !important;
+  }
+  #page-9-kiut .stat-tile {
+    padding: 12px 8px !important;
+  }
+  #page-9-kiut .about-col {
+    padding: 14px 22px 12px !important;
+  }
+  #page-9-kiut .about-col h4 {
+    margin-bottom: 6px !important;
+    font-size: 15px !important;
+  }
+  #page-9-kiut .about-col p {
+    margin: 0 !important;
+    font-size: 10.6px !important;
+    line-height: 1.45 !important;
+  }
+
+  #page-9-kiut .feature-header-text {
+    margin-top: 8px !important;
+    margin-bottom: 6px !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* 12 key points, compact 3x4 */
+  #page-9-kiut .feature-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 7px !important;
+    padding: 2px 36px 8px !important;
+    flex-shrink: 0 !important;
+  }
+  #page-9-kiut .feat-card {
+    min-height: 34px !important;
+    padding: 7px 6px !important;
+  }
+  #page-9-kiut .feat-card b {
+    font-size: 7.2px !important;
+    line-height: 1.12 !important;
+    text-transform: uppercase;
+  }
+
+  /*
+    CRITICAL: stop fee block from expanding + centering
+    (that creates large white gaps above/below fee structure).
+    Pack fee directly under key points like a normal section.
+  */
+  #page-9-kiut .fee-block {
+    flex: 1 1 auto !important;
+    flex-grow: 1 !important;
+    flex-shrink: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important; /* equal gap above & below fee structure */
+    padding: 8px 36px !important;
+    margin: 0 !important;
+    gap: 6px !important;
+    min-height: 0 !important;
+  }
+  #page-9-kiut .fee-header-text {
+    margin: 0 !important;
+  }
+  #page-9-kiut .fee-header-text h4 {
+    margin: 0 0 6px 0 !important;
+    font-size: 17px !important;
+  }
+  #page-9-kiut .fee-table-main {
+    width: 100% !important;
+  }
+  #page-9-kiut .fee-table-main th {
+    padding: 10px 10px !important;
+    font-size: 7.5px !important;
+  }
+  #page-9-kiut .fee-table-main td {
+    padding: 9px 10px !important;
+    font-size: 11px !important;
+  }
+
+  /*
+    Bottom blue box: same height language as other pages
+    (standard accred-strip padding/margin, 4 equal columns)
+  */
+  #page-9-kiut .accred-strip.kiu-accred,
+  #page-9-kiut .accred-strip {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    padding: 16px 20px !important;
+    margin: 0 40px 16px !important; /* fixed bottom strip */
+    border-radius: 13px !important;
+    flex-shrink: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    align-content: center !important;
+  }
+  #page-9-kiut .accred-strip .accred-item {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    min-width: 0 !important;
+  }
+  #page-9-kiut .accred-strip .accred-icon {
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 8px !important;
+    flex-shrink: 0 !important;
+  }
+  #page-9-kiut .accred-strip .accred-icon svg {
+    width: 16px !important;
+    height: 16px !important;
+  }
+  #page-9-kiut .accred-strip .accred-txt b {
+    font-size: 8px !important;
+    line-height: 1.15 !important;
+  }
+  #page-9-kiut .accred-strip .accred-txt span {
+    font-size: 7.2px !important;
+    line-height: 1.2 !important;
+    opacity: 0.65 !important;
+  }
+
+  @media print {
+    #page-9-kiut.uni-detail-page {
+      height: 1123px !important;
+      box-shadow: none !important;
+    }
+    #page-9-kiut .fee-block,
+    #page-9-kiut .accred-strip,
+    #page-9-kiut .feat-card,
+    #page-9-kiut .uni-info-container {
+      box-shadow: none !important;
+      -webkit-box-shadow: none !important;
+    }
+  }
+</style>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a1c342c2798d24f5',t:'MTc4NDIyODU0MQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
